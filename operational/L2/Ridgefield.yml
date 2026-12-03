@@ -9,3 +9,34 @@ variables:
     range_check: {lower: -2, upper: 2}
   Sig_IRGA:  # default (80, 102.5)
     range_check: {lower: 70, upper: 101}
+  # soil1 CS650 temperatures. A probe that stops reports exactly 0, which the
+  # default Ts range [0, 60] passes, so the lower limit is raised to 1 degC
+  # (the lowest real reading on record is 4.8 degC, 2019-06-20). That catches
+  # the 10 cm "b"/"c" dropouts (all zero 2024-08-13 -> 2026-05-25, then spells
+  # of up to 8 days) and the Aug 2016 commissioning values (0.03-0.3).
+  # The 10 cm "a", 20, 40 and 80 cm probes failed together and are also
+  # excluded open-ended from 2024-08-13 (on the operator list, 2026-12-03);
+  # add an end date when they are replaced.
+  Ts_0.1md:
+    range_check: {lower: 1, upper: 60}
+    exclude_dates:
+      - start: 2024-08-13 05:30
+        comment: &rf_soil1_probes >-
+          soil1 CS650 probes 10a, 20, 40 and 80 cm dead: temperature reads
+          exactly 0 from 2024-08-13 05:15 (moisture missing since 2024-05-29)
+  Ts_0.2md:
+    range_check: {lower: 1, upper: 60}
+    exclude_dates:
+      - {start: 2024-08-13 05:30, comment: *rf_soil1_probes}
+  Ts_0.4md:
+    range_check: {lower: 1, upper: 60}
+    exclude_dates:
+      - {start: 2024-08-13 05:30, comment: *rf_soil1_probes}
+  Ts_0.8md:
+    range_check: {lower: 1, upper: 60}
+    exclude_dates:
+      - {start: 2024-08-13 05:30, comment: *rf_soil1_probes}
+  Ts_0.1me:
+    range_check: {lower: 1, upper: 60}
+  Ts_0.1mf:
+    range_check: {lower: 1, upper: 60}
