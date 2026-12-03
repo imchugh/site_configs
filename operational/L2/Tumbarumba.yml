@@ -5,3 +5,11 @@
 
 site: Tumbarumba
 variables:
+  # Heat flux plate self-calibration: the logger heats both HFP01SC plates once
+  # a day (the 00:15 record, about +30 W/m^2) and sets shf_cal_on_f to -1. The
+  # 15-minute table is averaged to 30 minutes at L1, so the half-hour holding
+  # that record is rejected. The flags stay at L2; drop them at L3.
+  Fg_0.16ma:
+    flag_check: {source: [Fg_0.16ma_QC], reject: [-1]}
+  Fg_0.16mb:
+    flag_check: {source: [Fg_0.16mb_QC], reject: [-1]}

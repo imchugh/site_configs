@@ -116,6 +116,22 @@ variables:
         instrument: Hukseflux HFP01SC
         units: W/m^2
         file: Tumbarumba_soil_soilHFandT
+  Fg_0.16ma_QC:
+    variable_type: quality_flag
+    height: -0.16
+    input_variables:
+      - name: shf_cal_on_f
+        instrument: Hukseflux HFP01SC
+        units: dimensionless
+        file: Tumbarumba_soil_soilHFandT
+  Fg_0.16mb_QC:
+    variable_type: quality_flag
+    height: -0.16
+    input_variables:
+      - name: shf_cal_on_f
+        instrument: Hukseflux HFP01SC
+        units: dimensionless
+        file: Tumbarumba_soil_soilHFandT
   Fld:
     statistic_type: average
     height: 71.0
