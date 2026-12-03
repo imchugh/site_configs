@@ -1,2 +1,4 @@
 instrument_validation_cache.json
 instrument_validation_cache.json.lock
+# LibreOffice lock files
+.~lock.*
