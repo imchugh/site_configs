@@ -5,3 +5,105 @@
 
 site: Boyagin
 variables:
+  # CS650 outages (found 2026-12-09): a probe that stops answering reads
+  # exactly 0 for temperature and EC (moisture goes missing), and both
+  # defaults' ranges ([0, 60] degC, [0, 8] dS/m) keep 0. Pit a = north of
+  # the tower, pit b = south. Windows are the first and last zero record.
+  # The pit a windows (all depths together): 2024-10-14 -> 12-14, and the
+  # 2025-05-09 midday zeros (site work?). Pit b: all depths 2026-06-17 ->
+  # 10-23; 5 cm b2 has not recovered; 5 cm b1 has never reported.
+  Ts_0.05ma2:
+    exclude_dates: &boyagin_pit_a
+      - start: 2024-10-14 17:00
+        end: 2024-12-14 18:30
+        comment: pit a CS650s all read 0 (Ts, EC), moisture missing
+      - start: 2025-05-09 11:30
+        end: 2025-05-09 15:30
+        comment: pit a CS650s all read 0 (Ts, EC) for 5 hours
+  EC_0.05ma2:
+    exclude_dates: *boyagin_pit_a
+  Ts_0.1ma1:
+    exclude_dates: *boyagin_pit_a
+  EC_0.1ma1:
+    exclude_dates: *boyagin_pit_a
+  Ts_0.1ma2:
+    exclude_dates: *boyagin_pit_a
+  EC_0.1ma2:
+    exclude_dates: *boyagin_pit_a
+  Ts_0.2ma1:
+    exclude_dates: *boyagin_pit_a
+  EC_0.2ma1:
+    exclude_dates: *boyagin_pit_a
+  Ts_0.2ma2:
+    exclude_dates: *boyagin_pit_a
+  EC_0.2ma2:
+    exclude_dates: *boyagin_pit_a
+  Ts_0.4ma:
+    exclude_dates: *boyagin_pit_a
+  EC_0.4ma:
+    exclude_dates: *boyagin_pit_a
+  Ts_0.8ma:
+    exclude_dates: *boyagin_pit_a
+  EC_0.8ma:
+    exclude_dates: *boyagin_pit_a
+  Ts_1.1ma:
+    exclude_dates: *boyagin_pit_a
+  EC_1.1ma:
+    exclude_dates: *boyagin_pit_a
+  Ts_0.05ma1:
+    exclude_dates:
+      - start: 2024-10-14 17:00
+        end: 2025-05-09 15:30
+        comment: 5 cm a1 CS650 read 0 (Ts, EC) until the 2025-05-09 visit
+  EC_0.05ma1:
+    exclude_dates:
+      - start: 2024-10-14 17:00
+        end: 2025-05-09 15:30
+        comment: 5 cm a1 CS650 read 0 (Ts, EC) until the 2025-05-09 visit
+  Ts_0.1mb1:
+    exclude_dates: &boyagin_pit_b
+      - start: 2026-06-17 16:00
+        end: 2026-10-23 13:00
+        comment: pit b CS650s all read 0 (Ts, EC), moisture missing
+  EC_0.1mb1:
+    exclude_dates: *boyagin_pit_b
+  Ts_0.1mb2:
+    exclude_dates: *boyagin_pit_b
+  EC_0.1mb2:
+    exclude_dates: *boyagin_pit_b
+  Ts_0.2mb1:
+    exclude_dates: *boyagin_pit_b
+  EC_0.2mb1:
+    exclude_dates: *boyagin_pit_b
+  Ts_0.2mb2:
+    exclude_dates: *boyagin_pit_b
+  EC_0.2mb2:
+    exclude_dates: *boyagin_pit_b
+  Ts_0.4mb:
+    exclude_dates: *boyagin_pit_b
+  EC_0.4mb:
+    exclude_dates: *boyagin_pit_b
+  Ts_0.8mb:
+    exclude_dates: *boyagin_pit_b
+  EC_0.8mb:
+    exclude_dates: *boyagin_pit_b
+  Ts_1.1mb:
+    exclude_dates: *boyagin_pit_b
+  EC_1.1mb:
+    exclude_dates: *boyagin_pit_b
+  Ts_0.05mb2:
+    exclude_dates:
+      - start: 2026-06-17 16:00
+        comment: 5 cm b2 CS650 reads 0 (Ts, EC) since the pit b outage; not recovered
+  EC_0.05mb2:
+    exclude_dates:
+      - start: 2026-06-17 16:00
+        comment: 5 cm b2 CS650 reads 0 (Ts, EC) since the pit b outage; not recovered
+  Ts_0.05mb1:
+    exclude_dates:
+      - start: 2024-12-13 15:30
+        comment: 5 cm b1 CS650 has read 0 (Ts, EC) for its whole record
+  EC_0.05mb1:
+    exclude_dates:
+      - start: 2024-12-13 15:30
+        comment: 5 cm b1 CS650 has read 0 (Ts, EC) for its whole record
