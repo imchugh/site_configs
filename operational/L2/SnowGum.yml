@@ -10,6 +10,22 @@ site: SnowGum
 variables:
   Fld:  # default (200, 700)
     range_check: {lower: 150, upper: 700}
+  # Wind standard deviations: windy alpine site, so the defaults ([0, 3]
+  # horizontal, [0, 1.5] vertical) reject ~7-9% of half-hours, unrotated
+  # (Ux/Uy/Uz) and rotated (U/V/W) alike. Highest on record: 5.4 m/s
+  # horizontal, 3.0 m/s vertical (2026-12-09).
+  Ux_SONIC_Sd:
+    range_check: {lower: 0, upper: 6}
+  Uy_SONIC_Sd:
+    range_check: {lower: 0, upper: 6}
+  Uz_SONIC_Sd:
+    range_check: {lower: 0, upper: 3}
+  U_SONIC_Sd:
+    range_check: {lower: 0, upper: 6}
+  V_SONIC_Sd:
+    range_check: {lower: 0, upper: 6}
+  W_SONIC_Sd:
+    range_check: {lower: 0, upper: 3}
   # Logger flux QC flags -- EasyFlux 1-9 flag scheme: reject 8 and 9
   Fco2:
     flag_check: {source: [Fco2_QC], reject: [8, 9]}
