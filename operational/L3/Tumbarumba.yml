@@ -1,0 +1,10 @@
+# L3 config for Tumbarumba: deltas over fluxcore's configs/l3/_l3_defaults.yml (DRAFT).
+#
+# soil_arrays drafted by tools/draft_l3_soil_arrays.py from the L2 store's
+# variable names (2026-12-10): review against the site's installation.
+
+site: Tumbarumba
+
+soil_arrays:
+  a: {Fg: Fg_0.16ma, Ts: [Ts_0.09ma, Ts_0.09mb], Sws: [Sws_0.1ma, Sws_0.1mb]}
+  b: {Fg: Fg_0.16mb, Ts: [Ts_0.09mb, Ts_0.09ma], Sws: [Sws_0.1mb, Sws_0.1ma]}

@@ -1,0 +1,11 @@
+# L3 config for AliceSpringsMulga: deltas over fluxcore's configs/l3/_l3_defaults.yml (DRAFT).
+#
+# soil_arrays drafted by tools/draft_l3_soil_arrays.py from the L2 store's
+# variable names (2026-12-10): review against the site's installation.
+
+site: AliceSpringsMulga
+
+soil_arrays:
+  a: {Fg: Fg_0.08ma, Ts: [Ts_0.04ma, Ts_0.04mb, Ts_0.04mc], Sws: [Sws_0.05ma, Sws_0.05mb, Sws_0.05mc]}
+  b: {Fg: Fg_0.08mb, Ts: [Ts_0.04mb, Ts_0.04ma, Ts_0.04mc], Sws: [Sws_0.05mb, Sws_0.05ma, Sws_0.05mc]}
+  c: {Fg: Fg_0.08mc, Ts: [Ts_0.04mc, Ts_0.04mb, Ts_0.04ma], Sws: [Sws_0.05mc, Sws_0.05mb, Sws_0.05ma]}

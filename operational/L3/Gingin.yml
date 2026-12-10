@@ -1,0 +1,17 @@
+# L3 config for Gingin: deltas over fluxcore's configs/l3/_l3_defaults.yml (DRAFT).
+#
+# soil_arrays drafted by tools/draft_l3_soil_arrays.py from the L2 store's
+# variable names (2026-12-10): review against the site's installation.
+
+site: Gingin
+
+soil_arrays:
+  a: {Fg: Fg_0.08ma, Ts: [Ts_0.04ma, Ts_0.06m, Ts_0.04mb], Sws: [Sws_0.06m, Sws_0.08mg, Sws_0.08mh]}
+  b: {Fg: Fg_0.08mb, Ts: [Ts_0.04mb, Ts_0.06m, Ts_0.04ma], Sws: [Sws_0.06m, Sws_0.08mg, Sws_0.08mh]}
+  c: {Fg: Fg_0.08mc, Ts: [Ts_0.04mc, Ts_0.06m, Ts_0.04mb], Sws: [Sws_0.06m, Sws_0.08mg, Sws_0.08mh]}
+  d: {Fg: Fg_0.08md, Ts: [Ts_0.04md, Ts_0.06m, Ts_0.04mc], Sws: [Sws_0.06m, Sws_0.08mg, Sws_0.08mh]}
+  e: {Fg: Fg_0.08me, Ts: [Ts_0.06m, Ts_0.04md, Ts_0.04mc], Sws: [Sws_0.06m, Sws_0.08mg, Sws_0.08mh]}
+  f: {Fg: Fg_0.08mf, Ts: [Ts_0.06m, Ts_0.08mg, Ts_0.04md], Sws: [Sws_0.06m, Sws_0.08mg, Sws_0.08mh]}
+  g: {Fg: Fg_0.16mg, Ts: [Ts_0.08mg, Ts_0.06m, Ts_0.08mh], Sws: [Sws_0.08mg, Sws_0.06m, Sws_0.08mh]}
+  h: {Fg: Fg_0.16mh, Ts: [Ts_0.08mh, Ts_0.06m, Ts_0.08mg], Sws: [Sws_0.08mh, Sws_0.06m, Sws_0.08mg]}
+  i: {Fg: Fg_0.16mi, Ts: [Ts_0.06m, Ts_0.08mh, Ts_0.08mg], Sws: [Sws_0.06m, Sws_0.08mh, Sws_0.08mg]}

@@ -1,0 +1,10 @@
+# L3 config for SturtPlains: deltas over fluxcore's configs/l3/_l3_defaults.yml (DRAFT).
+#
+# soil_arrays drafted by tools/draft_l3_soil_arrays.py from the L2 store's
+# variable names (2026-12-10): review against the site's installation.
+
+site: SturtPlains
+
+soil_arrays:
+  a1: {Fg: Fg_0.08ma1, Ts: [Ts_0.08ma, Ts_0.05mb], Sws: [Sws_0.05mb]}
+  a2: {Fg: Fg_0.08ma2, Ts: [Ts_0.08ma, Ts_0.05mb], Sws: [Sws_0.05mb]}

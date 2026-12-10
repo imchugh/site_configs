@@ -1,0 +1,12 @@
+# L3 config for Boolcoomatta: deltas over fluxcore's configs/l3/_l3_defaults.yml (DRAFT).
+#
+# soil_arrays drafted by tools/draft_l3_soil_arrays.py from the L2 store's
+# variable names (2026-12-10): review against the site's installation.
+
+site: Boolcoomatta
+
+soil_arrays:
+  a: {Fg: Fg_0.18ma, Ts: [Ts_0.1ma, Ts_0.1mb, Ts_0.1mc], Sws: [Sws_0.16ma, Sws_0.16mb, Sws_0.16mc]}
+  b: {Fg: Fg_0.18mb, Ts: [Ts_0.1mb, Ts_0.1ma, Ts_0.1mc], Sws: [Sws_0.16mb, Sws_0.16ma, Sws_0.16mc]}
+  c: {Fg: Fg_0.18mc, Ts: [Ts_0.1mc, Ts_0.1mb, Ts_0.1md], Sws: [Sws_0.16mc, Sws_0.16mb, Sws_0.16md]}
+  d: {Fg: Fg_0.18md, Ts: [Ts_0.1md, Ts_0.1mc, Ts_0.1mb], Sws: [Sws_0.16md, Sws_0.16mc, Sws_0.16mb]}

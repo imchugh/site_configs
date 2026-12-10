@@ -1,0 +1,12 @@
+# L3 config for CowBay: deltas over fluxcore's configs/l3/_l3_defaults.yml (DRAFT).
+#
+# soil_arrays drafted by tools/draft_l3_soil_arrays.py from the L2 store's
+# variable names (2026-12-10): review against the site's installation.
+
+site: CowBay
+
+soil_arrays:
+  a1: {Fg: Fg_0.1ma1, Ts: [Ts_0.07ma, Ts_0.07mb], Sws: [Sws_0.1ma]}
+  a2: {Fg: Fg_0.1ma2, Ts: [Ts_0.07ma, Ts_0.07mb], Sws: [Sws_0.1ma]}
+  b1: {Fg: Fg_0.1mb1, Ts: [Ts_0.07mb, Ts_0.07ma], Sws: [Sws_0.1ma]}
+  b2: {Fg: Fg_0.1mb2, Ts: [Ts_0.07mb, Ts_0.07ma], Sws: [Sws_0.1ma]}

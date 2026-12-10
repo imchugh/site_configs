@@ -1,0 +1,13 @@
+# L3 config for Yanco: deltas over fluxcore's configs/l3/_l3_defaults.yml (DRAFT).
+#
+# soil_arrays drafted by tools/draft_l3_soil_arrays.py from the L2 store's
+# variable names (2026-12-10): review against the site's installation.
+
+site: Yanco
+
+soil_arrays:
+  a: {Fg: Fg_0.08ma, Ts: [Ts_0.05ma, Ts_0.05mb, Ts_0.05mc], Sws: [Sws_0.1ma, Sws_0.1mb, Sws_0.1mc]}
+  b: {Fg: Fg_0.08mb, Ts: [Ts_0.05mb, Ts_0.05ma, Ts_0.05mc], Sws: [Sws_0.1mb, Sws_0.1ma, Sws_0.1mc]}
+  c: {Fg: Fg_0.08mc, Ts: [Ts_0.05mc, Ts_0.05mb, Ts_0.05md], Sws: [Sws_0.1mc, Sws_0.1mb, Sws_0.1md]}
+  d: {Fg: Fg_0.08md, Ts: [Ts_0.05md, Ts_0.05mc, Ts_0.05me], Sws: [Sws_0.1md, Sws_0.1mc, Sws_0.1me]}
+  e: {Fg: Fg_0.08me, Ts: [Ts_0.05me, Ts_0.05md, Ts_0.05mc], Sws: [Sws_0.1me, Sws_0.1md, Sws_0.1mc]}

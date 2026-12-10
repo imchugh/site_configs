@@ -1,0 +1,10 @@
+# L3 config for Dookie2: deltas over fluxcore's configs/l3/_l3_defaults.yml (DRAFT).
+#
+# soil_arrays drafted by tools/draft_l3_soil_arrays.py from the L2 store's
+# variable names (2026-12-10): review against the site's installation.
+
+site: Dookie2
+
+soil_arrays:
+  a: {Fg: Fg_0.18ma, Ts: [Ts_0.25ma], Sws: [Sws_0.16ma, Sws_0.18mb]}  # REVIEW: Ts_0.25ma is below the plate
+  b: {Fg: Fg_0.18mb, Ts: [Ts_0.25ma], Sws: [Sws_0.18mb, Sws_0.16ma]}  # REVIEW: Ts_0.25ma is below the plate

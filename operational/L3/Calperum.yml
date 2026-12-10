@@ -14,8 +14,11 @@
 #   DB and reach L3 through the L1/L2 store attrs, never through this file.
 #   - CorrectFgForStorage Yes: the default. ApplyFco2Storage No: L3 doesn't
 #     add storage yet (that waits for the profile import).
-#   - [Variables]: every AverageSeries and MergeSeries is reproduced by the
-#     default rules, apart from these deliberate departures:
+#   - [Variables], soil: the bare Ts/Sws/Fg AverageSeries become the explicit
+#     soil_arrays below (one per plate, storage-corrected per plate, then averaged).
+#     The per-depth profile averages (Ts_0.25m etc.) are not carried over.
+#   - [Variables], the rest: every MergeSeries is reproduced by the default rules,
+#     apart from these deliberate departures:
 #       AH  [AH_IRGA_Av]   -> [AH_IRGA_Av, AH_2m]               slow AH as fallback
 #       Ws  [Ws_SONIC_Av]  -> [Ws_SONIC_Av, Ws_8m_Av, Ws_2m_Av]  slow wind as fallback
 #       Wd  [Wd_SONIC_Av]  -> [Wd_SONIC_Av, Wd_8m_Av, Wd_2m_Av]
@@ -25,4 +28,9 @@
 # units are fixed), KeepIntermediateSeries, call_mode, show_plots, [Plots].
 
 site: Calperum
+soil_arrays:
+  a: {Fg: Fg_0.08ma, Ts: [Ts_0.08ma, Ts_0.08mb, Ts_0.08mc], Sws: [Sws_0.1ma, Sws_0.1mb, Sws_0.1mc]}
+  b: {Fg: Fg_0.08mb, Ts: [Ts_0.08mb, Ts_0.08ma, Ts_0.08mc], Sws: [Sws_0.1mb, Sws_0.1ma, Sws_0.1mc]}
+  c: {Fg: Fg_0.08mc, Ts: [Ts_0.08mc, Ts_0.08mb, Ts_0.08ma], Sws: [Sws_0.1mc, Sws_0.1mb, Sws_0.1ma]}
+
 series:
