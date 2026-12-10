@@ -5,6 +5,10 @@
 
 site: Fletcherview
 
+# The logger's Fco2 and Fe are Fc_raw/Fe_raw (no WPL correction): never use them,
+# not even to fill gaps in the calculated fluxes. Fh_Avg is fine.
+drop_ingested: [Fco2, Fe]
+
 soil_arrays:
   a: {Fg: Fg_0.08ma, Ts: [Ts_0.04ma, Ts_0.04mb, Ts_0.04mc], Sws: [Sws_0.05ma, Sws_0.05mb, Sws_0.05mc]}
   b: {Fg: Fg_0.08mb, Ts: [Ts_0.04mb, Ts_0.04ma, Ts_0.04mc], Sws: [Sws_0.05mb, Sws_0.05ma, Sws_0.05mc]}

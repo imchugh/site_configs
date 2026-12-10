@@ -240,6 +240,14 @@ variables:
         instrument: Campbell Scientific EC155
         units: percent
         file: SnowGum_EC_Flux_CSFormat
+  Rhod:
+    statistic_type: average
+    height: 14.0
+    input_variables:
+      - name: rho_d
+        instrument: Campbell Scientific EC155
+        units: g/m^3
+        file: SnowGum_EC_Flux_Notes
   SigCO2_IRGA:
     statistic_type: average
     height: 14.0
@@ -336,7 +344,7 @@ variables:
         instrument:
           sonic_anemometer: Campbell Scientific CSAT3A
           irga: Campbell Scientific EC155
-        units: g/m^2/s
+        units: m.mmol/mol/s
         file: SnowGum_EC_Flux_Notes
   UxC:
     statistic_type: average
@@ -346,7 +354,7 @@ variables:
         instrument:
           sonic_anemometer: Campbell Scientific CSAT3A
           irga: Campbell Scientific EC155
-        units: mg/m^2/s
+        units: m.umol/mol/s
         file: SnowGum_EC_Flux_Notes
   UxT:
     statistic_type: average
@@ -396,7 +404,7 @@ variables:
         instrument:
           sonic_anemometer: Campbell Scientific CSAT3A
           irga: Campbell Scientific EC155
-        units: g/m^2/s
+        units: m.mmol/mol/s
         file: SnowGum_EC_Flux_Notes
   UyC:
     statistic_type: average
@@ -406,7 +414,7 @@ variables:
         instrument:
           sonic_anemometer: Campbell Scientific CSAT3A
           irga: Campbell Scientific EC155
-        units: mg/m^2/s
+        units: m.umol/mol/s
         file: SnowGum_EC_Flux_Notes
   UyT:
     statistic_type: average
@@ -448,7 +456,7 @@ variables:
         instrument:
           sonic_anemometer: Campbell Scientific CSAT3A
           irga: Campbell Scientific EC155
-        units: g/m^2/s
+        units: m.mmol/mol/s
         file: SnowGum_EC_Flux_Notes
   UzC:
     statistic_type: average
@@ -458,7 +466,7 @@ variables:
         instrument:
           sonic_anemometer: Campbell Scientific CSAT3A
           irga: Campbell Scientific EC155
-        units: mg/m^2/s
+        units: m.umol/mol/s
         file: SnowGum_EC_Flux_Notes
   UzT:
     statistic_type: average
