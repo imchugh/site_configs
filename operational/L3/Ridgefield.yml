@@ -5,6 +5,10 @@
 
 site: Ridgefield
 
+# The logger's own fluxes are 30 min late (each matches the covariances of the
+# record before; site_issues.md): never use them, not even to fill gaps.
+drop_ingested: [Fco2, Fe, Fh, Fm, ustar]
+
 soil_arrays:
   a: {Fg: Fg_0.1ma, Ts: [Ts_0.05ma, Ts_0.1md, Ts_0.1me], Sws: [Sws_0.05ma, Sws_0.1md, Sws_0.1me]}
   b: {Fg: Fg_0.1mb, Ts: [Ts_0.05ma, Ts_0.1md, Ts_0.1me], Sws: [Sws_0.05ma, Sws_0.1md, Sws_0.1me]}

@@ -5,6 +5,10 @@
 
 site: Gingin
 
+# The logger's own fluxes are 30 min late (each matches the covariances of the
+# record before; site_issues.md): never use them, not even to fill gaps.
+drop_ingested: [Fco2, Fe, Fh, Fm, ustar]
+
 soil_arrays:
   a: {Fg: Fg_0.08ma, Ts: [Ts_0.04ma, Ts_0.06m, Ts_0.04mb], Sws: [Sws_0.06m, Sws_0.08mg, Sws_0.08mh]}
   b: {Fg: Fg_0.08mb, Ts: [Ts_0.04mb, Ts_0.06m, Ts_0.04ma], Sws: [Sws_0.06m, Sws_0.08mg, Sws_0.08mh]}

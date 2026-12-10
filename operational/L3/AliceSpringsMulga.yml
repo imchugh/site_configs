@@ -5,6 +5,11 @@
 
 site: AliceSpringsMulga
 
+# The logger's Fh, Fm and ustar were 30 min late in 2022-24 (each matches the
+# covariances of the record before; site_issues.md): never use them, not even
+# to fill gaps. Its logger Fco2 and Fe (2025 on) line up.
+drop_ingested: [Fh, Fm, ustar]
+
 soil_arrays:
   a: {Fg: Fg_0.08ma, Ts: [Ts_0.04ma, Ts_0.04mb, Ts_0.04mc], Sws: [Sws_0.05ma, Sws_0.05mb, Sws_0.05mc]}
   b: {Fg: Fg_0.08mb, Ts: [Ts_0.04mb, Ts_0.04ma, Ts_0.04mc], Sws: [Sws_0.05mb, Sws_0.05ma, Sws_0.05mc]}
