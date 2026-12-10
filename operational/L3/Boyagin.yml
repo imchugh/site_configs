@@ -6,5 +6,5 @@
 site: Boyagin
 
 soil_arrays:
-  a: {Fg: Fg_0.08ma, Ts: [Ts_0.05ma1, Ts_0.05mb1], Sws: [Sws_0.05ma1, Sws_0.05mb1]}
-  b: {Fg: Fg_0.08mb, Ts: [Ts_0.05mb1, Ts_0.05ma1], Sws: [Sws_0.05mb1, Sws_0.05ma1]}
+  a: {Fg: Fg_0.08ma, Ts: [Ts_0.05ma1, Ts_0.05ma2, Ts_0.05mb1], Sws: [Sws_0.05ma1, Sws_0.05ma2, Sws_0.05mb1]}
+  b: {Fg: Fg_0.08mb, Ts: [Ts_0.05mb1, Ts_0.05mb2, Ts_0.05ma1], Sws: [Sws_0.05mb1, Sws_0.05mb2, Sws_0.05ma1]}
