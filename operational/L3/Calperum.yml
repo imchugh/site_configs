@@ -1,4 +1,4 @@
-# L3 config for Calperum: deltas over fluxcore's configs/l3/_l3_defaults.yml (DRAFT).
+# L3 config for Calperum: deltas over fluxcore's configs/L3/_L3_defaults.yml (DRAFT).
 #
 # Source: PyFluxPro's L3_autogen.txt for Calperum. With the defaults and the L2
 # store's own facts, nothing in it needs a delta:
