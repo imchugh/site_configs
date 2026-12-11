@@ -38,3 +38,33 @@ variables:
           88% of records to the end of the old logger. The old program
           corrects Fld/Flu with Tb (Fld = raw + sigma*Tb^4, checked), so they
           are wrong too.
+  Ta_23m:
+    exclude_dates:
+      - start: 2024-02-12 00:00
+        end: 2025-09-08 17:30
+        comment: >-
+          Old 23 m HMP45C faulty: intermittent from 2024-02-12 (Ta 2-4 K off,
+          AH low on some days), failed 2024-03-01 (RH ~70% low, AH ~20 g/m^3
+          low, Ta 5-6 K low through 2024, then erratic) to the end of the old
+          logger. The 2 m HMP45C, the sonic and the IRGA agree throughout;
+          values pass the range check. The new HMP155 (2025-10-13 on) is fine.
+  RH_23m:
+    exclude_dates:
+      - start: 2024-02-12 00:00
+        end: 2025-09-08 17:30
+        comment: >-
+          Old 23 m HMP45C faulty: intermittent from 2024-02-12 (Ta 2-4 K off,
+          AH low on some days), failed 2024-03-01 (RH ~70% low, AH ~20 g/m^3
+          low, Ta 5-6 K low through 2024, then erratic) to the end of the old
+          logger. The 2 m HMP45C, the sonic and the IRGA agree throughout;
+          values pass the range check. The new HMP155 (2025-10-13 on) is fine.
+  AH_23m:
+    exclude_dates:
+      - start: 2024-02-12 00:00
+        end: 2025-09-08 17:30
+        comment: >-
+          Old 23 m HMP45C faulty: intermittent from 2024-02-12 (Ta 2-4 K off,
+          AH low on some days), failed 2024-03-01 (RH ~70% low, AH ~20 g/m^3
+          low, Ta 5-6 K low through 2024, then erratic) to the end of the old
+          logger. The 2 m HMP45C, the sonic and the IRGA agree throughout;
+          values pass the range check. The new HMP155 (2025-10-13 on) is fine.
