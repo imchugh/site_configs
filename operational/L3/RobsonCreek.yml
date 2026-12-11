@@ -5,6 +5,11 @@
 
 site: RobsonCreek
 
+# The logger's fluxes are provisional (WPL-corrected but unrotated): L3's
+# own, from the covariances, come first; the logger's fill gaps (unless
+# dropped in drop_ingested).
+flux_preference: calculated
+
 # The logger's own fluxes are 30 min late (each matches the covariances of the
 # record before; site_issues.md): never use them, not even to fill gaps.
 drop_ingested: [Fco2, Fe, Fh, Fm, ustar]

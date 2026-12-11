@@ -5,6 +5,10 @@
 
 site: Wedgetail
 
+# EasyFlux finalises the fluxes on the logger: they come first, and L3's own,
+# from the covariances, fill gaps.
+flux_preference: ingested
+
 soil_arrays:
   a: {Fg: Fg_0.08ma, Ts: [Ts_0.08ma], Sws: [Sws_0.1mb]}
 

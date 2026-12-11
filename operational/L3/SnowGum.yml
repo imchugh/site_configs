@@ -5,6 +5,10 @@
 
 site: SnowGum
 
+# EasyFlux finalises the fluxes on the logger: they come first, and L3's own,
+# from the covariances, fill gaps.
+flux_preference: ingested
+
 soil_arrays:
   a: {Fg: Fg_0.08ma, Ts: [Ts_0.1ma, Ts_0.1mb], Sws: [Sws_0.1ma, Sws_0.1mb]}
   b: {Fg: Fg_0.08mb, Ts: [Ts_0.1mb, Ts_0.1ma], Sws: [Sws_0.1mb, Sws_0.1ma]}

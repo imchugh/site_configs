@@ -5,6 +5,11 @@
 
 site: AliceSpringsMulga
 
+# The logger's fluxes are provisional (WPL-corrected but unrotated): L3's
+# own, from the covariances, come first; the logger's fill gaps (unless
+# dropped in drop_ingested).
+flux_preference: calculated
+
 # The logger's Fh, Fm and ustar were 30 min late in 2022-24 (each matches the
 # covariances of the record before; site_issues.md): never use them, not even
 # to fill gaps. Its logger Fco2 and Fe (2025 on) line up.

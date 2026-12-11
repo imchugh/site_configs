@@ -5,6 +5,11 @@
 
 site: Dookie3
 
+# The logger's fluxes are provisional (WPL-corrected but unrotated): L3's
+# own, from the covariances, come first; the logger's fill gaps (unless
+# dropped in drop_ingested).
+flux_preference: calculated
+
 soil_arrays:
   a: {Fg: Fg_0.17ma, Ts: [Ts_0.25ma, Ts_0.25mb], Sws: [Sws_0.17ma, Sws_0.15mb]}  # REVIEW: Ts_0.25ma is below the plate
   b: {Fg: Fg_0.15mb, Ts: [Ts_0.25mb, Ts_0.25ma], Sws: [Sws_0.15mb]}  # REVIEW: Ts_0.25mb is below the plate

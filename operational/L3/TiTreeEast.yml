@@ -5,6 +5,11 @@
 
 site: TiTreeEast
 
+# The logger's fluxes are provisional (WPL-corrected but unrotated): L3's
+# own, from the covariances, come first; the logger's fill gaps (unless
+# dropped in drop_ingested).
+flux_preference: calculated
+
 soil_arrays:
   a: {Fg: Fg_0.16ma, Ts: [Ts_0.09ma], Sws: [Sws_0.1ma]}
 

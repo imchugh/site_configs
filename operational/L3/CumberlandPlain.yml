@@ -5,6 +5,10 @@
 
 site: CumberlandPlain
 
+# SmartFlux finalises the fluxes (EddyPro on the system): they come first,
+# and L3's own, from the covariances, fill gaps.
+flux_preference: ingested
+
 soil_arrays:
   a: {Fg: Fg_0.08ma, Ts: [Ts_0.08ma, Ts_0.08mb], Sws: [Sws_0.08ma, Sws_0.08mb]}
   b: {Fg: Fg_0.08mb, Ts: [Ts_0.08mb, Ts_0.08ma], Sws: [Sws_0.08mb, Sws_0.08ma]}

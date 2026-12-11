@@ -2,8 +2,8 @@
 #
 # Source: PyFluxPro's L3_autogen.txt for Calperum. With the defaults and the L2
 # store's own facts, nothing in it needs a delta:
-#   - CalculateFluxes / MassmanCorrection Yes: flux_system TERNFLUX gives
-#     flux_preference "calculated", and the store has the covariances.
+#   - CalculateFluxes / MassmanCorrection Yes: flux_preference "calculated"
+#     (below), and the store has the covariances.
 #     Logger fluxes would only fill where the covariances are missing, and
 #     drop_ingested (below) stops even that.
 #   - Massman zmd 18.02: derived, flux height 20 - 0.66 * canopy height 3.
@@ -29,6 +29,12 @@
 # units are fixed), KeepIntermediateSeries, call_mode, show_plots, [Plots].
 
 site: Calperum
+
+# The logger's fluxes are provisional (WPL-corrected but unrotated): L3's
+# own, from the covariances, come first; the logger's fill gaps (unless
+# dropped in drop_ingested).
+flux_preference: calculated
+
 # The logger's own fluxes are 30 min late (each matches the covariances of the
 # record before; site_issues.md): never use them, not even to fill gaps.
 # Whole record: the later logger's fluxes are dropped too (gap fill only).

@@ -5,6 +5,10 @@
 
 site: MyallValeA
 
+# EasyFlux finalises the fluxes on the logger: they come first, and L3's own,
+# from the covariances, fill gaps.
+flux_preference: ingested
+
 soil_arrays:
   a: {Fg: Fg_0.16ma, Ts: [Ts_0.08ma, Ts_0.08mb, Ts_0.08mc], Sws: [Sws_0.08ma, Sws_0.08mb, Sws_0.08mc]}
   b: {Fg: Fg_0.16mb, Ts: [Ts_0.08mb, Ts_0.08ma, Ts_0.08mc], Sws: [Sws_0.08mb, Sws_0.08ma, Sws_0.08mc]}
