@@ -8,3 +8,18 @@ site: SturtPlains
 soil_arrays:
   a1: {Fg: Fg_0.08ma1, Ts: [Ts_0.08ma, Ts_0.05mb], Sws: [Sws_0.05mb]}
   a2: {Fg: Fg_0.08ma2, Ts: [Ts_0.08ma, Ts_0.05mb], Sws: [Sws_0.05mb]}
+
+# Ta for the CO2 dry mole fraction, first available wins: a probe at EC
+# height (within 2 m of the IRGA), then the sonic, then other probes.
+co2:
+  Ta: [Ta_5m, Ta_SONIC_Av]
+
+# The met series L3 builds, and nothing else. merge: the first source
+# reporting wins; average: the mean of those reporting.
+series:
+  Ta: {merge: [Ta_5m, Ta_SONIC_Av]}
+  RH: {merge: [RH_5m]}
+  AH: {merge: [AH_IRGA_Av, AH_5m]}
+  CO2: {merge: [CO2_IRGA_Av]}
+  Ws: {merge: [Ws_SONIC_Av]}
+  Wd: {merge: [Wd_SONIC_Av]}

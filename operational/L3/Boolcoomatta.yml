@@ -10,3 +10,18 @@ soil_arrays:
   b: {Fg: Fg_0.18mb, Ts: [Ts_0.1mb, Ts_0.1ma, Ts_0.1mc], Sws: [Sws_0.16mb, Sws_0.16ma, Sws_0.16mc]}
   c: {Fg: Fg_0.18mc, Ts: [Ts_0.1mc, Ts_0.1mb, Ts_0.1md], Sws: [Sws_0.16mc, Sws_0.16mb, Sws_0.16md]}
   d: {Fg: Fg_0.18md, Ts: [Ts_0.1md, Ts_0.1mc, Ts_0.1mb], Sws: [Sws_0.16md, Sws_0.16mc, Sws_0.16mb]}
+
+# Ta for the CO2 dry mole fraction, first available wins: a probe at EC
+# height (within 2 m of the IRGA), then the sonic, then other probes.
+co2:
+  Ta: [Ta_6.55m, Ta_SONIC_Av]
+
+# The met series L3 builds, and nothing else. merge: the first source
+# reporting wins; average: the mean of those reporting.
+series:
+  Ta: {merge: [Ta_6.55m, Ta_SONIC_Av]}
+  RH: {merge: [RH_6.55m]}
+  AH: {merge: [AH_IRGA_Av, AH_6.55m]}
+  CO2: {merge: [CO2_IRGA_Av]}
+  Ws: {merge: [Ws_SONIC_Av]}
+  Wd: {merge: [Wd_SONIC_Av]}

@@ -12,3 +12,18 @@ drop_ingested: [Fco2, Fe, Fh, Fm, ustar]
 soil_arrays:
   a1: {Fg: Fg_0.1ma1, Ts: [Ts_0.07ma], Sws: [Sws_0.1ma]}
   a2: {Fg: Fg_0.1ma2, Ts: [Ts_0.07ma], Sws: [Sws_0.1ma]}
+
+# Ta for the CO2 dry mole fraction, first available wins: a probe at EC
+# height (within 2 m of the IRGA), then the sonic, then other probes.
+co2:
+  Ta: [Ta_40m, Ta_SONIC_Av]
+
+# The met series L3 builds, and nothing else. merge: the first source
+# reporting wins; average: the mean of those reporting.
+series:
+  Ta: {merge: [Ta_40m, Ta_SONIC_Av]}
+  RH: {merge: [RH_40m]}
+  AH: {merge: [AH_IRGA_Av, AH_40m]}
+  CO2: {merge: [CO2_IRGA_Av]}
+  Ws: {merge: [Ws_SONIC_Av]}
+  Wd: {merge: [Wd_SONIC_Av]}

@@ -8,3 +8,19 @@ site: Litchfield
 soil_arrays:
   a: {Fg: Fg_0.08ma, Ts: [Ts_0.05mb], Sws: [Sws_0.05ma, Sws_0.05mb]}
   b: {Fg: Fg_0.08mb, Ts: [Ts_0.05mb], Sws: [Sws_0.05mb, Sws_0.05ma]}
+
+# Ta for the CO2 dry mole fraction, first available wins: a probe at EC
+# height (within 2 m of the IRGA), then the sonic, then other probes.
+# REVIEW: no Ta probe within 2 m of the IRGA (23 m): the sonic comes first
+co2:
+  Ta: [Ta_SONIC_Av, Ta_15m, Ta_30m]
+
+# The met series L3 builds, and nothing else. merge: the first source
+# reporting wins; average: the mean of those reporting.
+series:
+  Ta: {merge: [Ta_15m, Ta_30m, Ta_SONIC_Av]}
+  RH: {merge: [RH_15m, RH_30m]}
+  AH: {merge: [AH_IRGA_Av, AH_15m, AH_30m]}
+  CO2: {merge: [CO2_IRGA_Av]}
+  Ws: {merge: [Ws_SONIC_Av]}
+  Wd: {merge: [Wd_SONIC_Av]}

@@ -8,3 +8,20 @@ site: SnowGum
 soil_arrays:
   a: {Fg: Fg_0.08ma, Ts: [Ts_0.1ma, Ts_0.1mb], Sws: [Sws_0.1ma, Sws_0.1mb]}
   b: {Fg: Fg_0.08mb, Ts: [Ts_0.1mb, Ts_0.1ma], Sws: [Sws_0.1mb, Sws_0.1ma]}
+
+# Ta for the CO2 dry mole fraction, first available wins: a probe at EC
+# height (within 2 m of the IRGA), then the sonic, then other probes.
+# REVIEW: Ta_14m (TA_1_1_1) equals the sonic Ta exactly: probably EasyFlux's
+# sonic-derived Ta, not a separate probe (site_issues.md).
+co2:
+  Ta: [Ta_14m, Ta_SONIC_Av, Ta_2m]
+
+# The met series L3 builds, and nothing else. merge: the first source
+# reporting wins; average: the mean of those reporting.
+series:
+  Ta: {merge: [Ta_14m, Ta_2m, Ta_SONIC_Av]}
+  RH: {merge: [RH_2m]}
+  AH: {merge: [AH_IRGA_Av, AH_2m]}
+  CO2: {merge: [CO2_IRGA_Av]}
+  Ws: {merge: [Ws_SONIC_Av]}
+  Wd: {merge: [Wd_SONIC_Av]}

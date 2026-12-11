@@ -11,3 +11,22 @@ soil_arrays:
   c: {Fg: Fg_0.08mc, Ts: [Ts_0.05mc, Ts_0.05mb, Ts_0.05md], Sws: [Sws_0.1mc, Sws_0.1mb, Sws_0.1md]}
   d: {Fg: Fg_0.08md, Ts: [Ts_0.05md, Ts_0.05mc, Ts_0.05me], Sws: [Sws_0.1md, Sws_0.1mc, Sws_0.1me]}
   e: {Fg: Fg_0.08me, Ts: [Ts_0.05me, Ts_0.05md, Ts_0.05mc], Sws: [Sws_0.1me, Sws_0.1md, Sws_0.1mc]}
+
+# Ta for the CO2 dry mole fraction, first available wins: a probe at EC
+# height (within 2 m of the IRGA), then the sonic, then other probes.
+# REVIEW: name and height attr disagree: Ta_16m (8 m), Ta_8m (4 m), Ta_4m (2 m)
+co2:
+  Ta: [Ta_16m, Ta_8m, Ta_SONIC_Av, Ta_4m, Ta_2m]
+
+# The met series L3 builds, and nothing else. merge: the first source
+# reporting wins; average: the mean of those reporting.
+series:
+  # REVIEW: name and height attr disagree: Ta_16m (8 m), Ta_8m (4 m), Ta_4m (2 m)
+  Ta: {merge: [Ta_16m, Ta_8m, Ta_4m, Ta_2m, Ta_SONIC_Av]}
+  # REVIEW: name and height attr disagree: RH_16m (8 m), RH_8m (4 m), RH_4m (2 m)
+  RH: {merge: [RH_16m, RH_8m, RH_4m, RH_2m]}
+  # REVIEW: name and height attr disagree: AH_16m (8 m), AH_8m (4 m), AH_4m (2 m)
+  AH: {merge: [AH_IRGA_Av, AH_16m, AH_8m, AH_4m, AH_2m]}
+  CO2: {merge: [CO2_IRGA_Av]}
+  Ws: {merge: [Ws_SONIC_Av]}
+  Wd: {merge: [Wd_SONIC_Av]}

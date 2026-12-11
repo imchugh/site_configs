@@ -8,3 +8,20 @@ site: CumberlandPlain
 soil_arrays:
   a: {Fg: Fg_0.08ma, Ts: [Ts_0.08ma, Ts_0.08mb], Sws: [Sws_0.08ma, Sws_0.08mb]}
   b: {Fg: Fg_0.08mb, Ts: [Ts_0.08mb, Ts_0.08ma], Sws: [Sws_0.08mb, Sws_0.08ma]}
+
+# Ta for the CO2 dry mole fraction, first available wins: a probe at EC
+# height (within 2 m of the IRGA), then the sonic, then other probes.
+# REVIEW: never reported: Ta_SONIC_Av
+co2:
+  Ta: [Ta_30m, Ta_SONIC_Av, Ta_7m]
+
+# The met series L3 builds, and nothing else. merge: the first source
+# reporting wins; average: the mean of those reporting.
+series:
+  # REVIEW: never reported: Ta_SONIC_Av
+  Ta: {merge: [Ta_30m, Ta_7m, Ta_SONIC_Av]}
+  RH: {merge: [RH_30m, RH_7m]}
+  AH: {merge: [AH_IRGA_Av, AH_30m, AH_7m]}
+  CO2: {merge: [CO2_IRGA_Av]}
+  Ws: {merge: [Ws_SONIC_Av, Ws_30m_Av, Ws_7m_Av]}
+  Wd: {merge: [Wd_SONIC_Av, Wd_30m_Av, Wd_7m_Av]}
