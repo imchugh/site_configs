@@ -41,7 +41,8 @@ soil_arrays:
 
 # Ta for the CO2 dry mole fraction, first available wins: a probe at EC
 # height (within 2 m of the IRGA), then the sonic, then other probes.
-# REVIEW: no Ta probe within 2 m of the IRGA (20 m): the sonic comes first
+# No Ta probe at flux height (20 m): the only probe is at 2 m (confirmed
+# 2026-12-11), so the sonic comes first.
 co2:
   Ta: [Ta_SONIC_Av, Ta_2m]
 
