@@ -25,7 +25,7 @@ variables:
       begin: 2026-10-20 12:00
   AH_IRGA_Av:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: Ah_7500_Avg
       instrument: LI-COR LI-7500RS
@@ -39,7 +39,7 @@ variables:
       begin: 2026-10-20 12:00
   AH_IRGA_Sd:
     statistic_type: standard_deviation
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covAhAh
       instrument: LI-COR LI-7500RS
@@ -54,7 +54,7 @@ variables:
       begin: 2026-10-20 12:00
   CO2c_IRGA_Av:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: Cc_7500_Avg
       instrument: LI-COR LI-7500RS
@@ -68,7 +68,7 @@ variables:
       begin: 2026-10-20 12:00
   CO2c_IRGA_Sd:
     statistic_type: standard_deviation
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covCcCc
       instrument: LI-COR LI-7500RS
@@ -83,7 +83,7 @@ variables:
       begin: 2026-10-20 12:00
   Diag_IRGA:
     variable_type: counter
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: 7500_Warn
       instrument: LI-COR LI-7500RS
@@ -99,7 +99,7 @@ variables:
       diag_type: valid_count
   Diag_SONIC:
     variable_type: counter
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: CSAT_Warn
       instrument: Campbell Scientific CSAT3B
@@ -317,7 +317,7 @@ variables:
       file: Gingin_EC_slow_flux
   Sig_IRGA:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: sig_strn_7500_Avg
       instrument: LI-COR LI-7500RS
@@ -785,7 +785,7 @@ variables:
       file: Gingin_soil_Soil_Min30
   Tv_SONIC_Av:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: Tv_CSAT_Avg
       instrument: Campbell Scientific CSAT3B
@@ -799,7 +799,7 @@ variables:
       begin: 2026-10-20 12:00
   Tv_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covTvTv
       instrument: Campbell Scientific CSAT3B
@@ -814,7 +814,7 @@ variables:
       begin: 2026-10-20 12:00
   UxA:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUxAh
       instrument:
@@ -832,7 +832,7 @@ variables:
       begin: 2026-10-20 12:00
   UxC:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUxCc
       instrument:
@@ -850,7 +850,7 @@ variables:
       begin: 2026-10-20 12:00
   UxT:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUxTv
       instrument: Campbell Scientific CSAT3B
@@ -864,7 +864,7 @@ variables:
       begin: 2026-10-20 12:00
   UxUy:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUxUy
       instrument: Campbell Scientific CSAT3B
@@ -878,7 +878,7 @@ variables:
       begin: 2026-10-20 12:00
   UxUz:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUzUx
       instrument: Campbell Scientific CSAT3B
@@ -892,7 +892,7 @@ variables:
       begin: 2026-10-20 12:00
   Ux_SONIC_Av:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: Ux_CSAT_Avg
       instrument: Campbell Scientific CSAT3B
@@ -906,7 +906,7 @@ variables:
       begin: 2026-10-20 12:00
   Ux_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUxUx
       instrument: Campbell Scientific CSAT3B
@@ -921,7 +921,7 @@ variables:
       begin: 2026-10-20 12:00
   UyA:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUyAh
       instrument:
@@ -939,7 +939,7 @@ variables:
       begin: 2026-10-20 12:00
   UyC:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUyCc
       instrument:
@@ -957,7 +957,7 @@ variables:
       begin: 2026-10-20 12:00
   UyT:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUyTv
       instrument: Campbell Scientific CSAT3B
@@ -971,7 +971,7 @@ variables:
       begin: 2026-10-20 12:00
   UyUz:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUzUy
       instrument: Campbell Scientific CSAT3B
@@ -985,7 +985,7 @@ variables:
       begin: 2026-10-20 12:00
   Uy_SONIC_Av:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: Uy_CSAT_Avg
       instrument: Campbell Scientific CSAT3B
@@ -999,7 +999,7 @@ variables:
       begin: 2026-10-20 12:00
   Uy_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUyUy
       instrument: Campbell Scientific CSAT3B
@@ -1014,7 +1014,7 @@ variables:
       begin: 2026-10-20 12:00
   UzA:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUzAh
       instrument:
@@ -1032,7 +1032,7 @@ variables:
       begin: 2026-10-20 12:00
   UzC:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUzCc
       instrument:
@@ -1050,7 +1050,7 @@ variables:
       begin: 2026-10-20 12:00
   UzT:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUzTv
       instrument: Campbell Scientific CSAT3B
@@ -1064,7 +1064,7 @@ variables:
       begin: 2026-10-20 12:00
   Uz_SONIC_Av:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: Uz_CSAT_Avg
       instrument: Campbell Scientific CSAT3B
@@ -1078,7 +1078,7 @@ variables:
       begin: 2026-10-20 12:00
   Uz_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: covUzUz
       instrument: Campbell Scientific CSAT3B
@@ -1093,7 +1093,7 @@ variables:
       begin: 2026-10-20 12:00
   Wd_SONIC_Av:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: WD_CSAT_Compass_Avg
       instrument: Campbell Scientific CSAT3B
@@ -1107,7 +1107,7 @@ variables:
       begin: 2026-10-20 12:00
   Wd_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 15
+    height: 15.3
     input_variables:
     - name: WD_CSAT_Sd
       instrument: Campbell Scientific CSAT3B
@@ -1191,7 +1191,7 @@ variables:
       begin: 2026-10-20 12:00
   Ws_SONIC_Av:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: WS_CSAT_Avg
       instrument: Campbell Scientific CSAT3B
@@ -1275,7 +1275,7 @@ variables:
       begin: 2026-10-20 12:00
   ps:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: ps_7500_Avg
       instrument: LI-COR LI-7500RS
@@ -1289,7 +1289,7 @@ variables:
       begin: 2026-10-20 12:00
   Fco2:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: Fc_Avg
       instrument:
@@ -1307,7 +1307,7 @@ variables:
       begin: 2026-10-20 12:00
   Fe:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: Fe_Avg
       instrument:
@@ -1325,7 +1325,7 @@ variables:
       begin: 2026-10-20 12:00
   Fh:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: Fh_Avg
       instrument: Campbell Scientific CSAT3B
@@ -1339,7 +1339,7 @@ variables:
       begin: 2026-10-20 12:00
   Fm:
     statistic_type: average
-    height: 15
+    height: 15.3
     input_variables:
     - name: Fm_Avg
       instrument: Campbell Scientific CSAT3B
@@ -1353,7 +1353,7 @@ variables:
       begin: 2026-10-20 12:00
   ustar:
     statistic_type: average
-    height: 15.0
+    height: 15.3
     input_variables:
     - name: ustar_Avg
       instrument: Campbell Scientific CSAT3B

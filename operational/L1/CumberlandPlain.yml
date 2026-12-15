@@ -9,7 +9,7 @@ flux_file: CumberlandPlain_EP_MASTER
 variables:
   CO2_IRGA_Av:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: co2_mixing_ratio
         instrument: LI-COR LI-7500RS
@@ -17,7 +17,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   CO2c_IRGA_Av:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: co2_molar_density
         instrument: LI-COR LI-7500RS
@@ -25,7 +25,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   CO2c_IRGA_Vr:
     statistic_type: variance
-    height: 30.0
+    height: 29
     input_variables:
       - name: co2_var
         instrument: LI-COR LI-7500RS
@@ -33,7 +33,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   Fco2:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: co2_flux
         instrument:
@@ -43,7 +43,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   Fco2_QC:
     variable_type: quality_flag
-    height: 30.0
+    height: 29
     input_variables:
       - name: qc_co2_flux
         instrument:
@@ -53,7 +53,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   Fe:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: LE
         instrument:
@@ -63,7 +63,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   Fe_QC:
     variable_type: quality_flag
-    height: 30.0
+    height: 29
     input_variables:
       - name: qc_LE
         instrument:
@@ -89,7 +89,7 @@ variables:
         file: CUP_AUTO_soil
   Fh:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: H
         instrument: Campbell Scientific CSAT3B
@@ -97,7 +97,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   Fh_QC:
     variable_type: quality_flag
-    height: 30.0
+    height: 29
     input_variables:
       - name: qc_H
         instrument: Campbell Scientific CSAT3B
@@ -121,7 +121,7 @@ variables:
         file: CUP_AUTO_climate
   Fm:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: Tau
         instrument: Campbell Scientific CSAT3B
@@ -129,7 +129,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   Fm_QC:
     variable_type: quality_flag
-    height: 30.0
+    height: 29
     input_variables:
       - name: qc_Tau
         instrument: Campbell Scientific CSAT3B
@@ -161,7 +161,7 @@ variables:
         file: CUP_AUTO_climate        
   AH_IRGA_Av:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: h2o_molar_density
         instrument: LI-COR LI-7500RS
@@ -169,7 +169,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   AH_IRGA_Vr:
     statistic_type: variance
-    height: 30.0
+    height: 29
     input_variables:
       - name: h2o_var
         instrument: LI-COR LI-7500RS
@@ -201,7 +201,7 @@ variables:
         file: CUP_AUTO_climate
   RH_IRGA_Av:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: RH
         instrument: LI-COR LI-7500RS
@@ -209,7 +209,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   Sig_IRGA:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: co2_signal_strength_7500_mean
         instrument: LI-COR LI-7500RS
@@ -287,7 +287,7 @@ variables:
         file: CUP_AUTO_soil
   Tv_SONIC_Av:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: sonic_temperature
         instrument: Campbell Scientific CSAT3B
@@ -295,7 +295,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   Tv_SONIC_Vr:
     statistic_type: variance
-    height: 30.0
+    height: 29
     input_variables:
       - name: ts_var
         instrument: Campbell Scientific CSAT3B
@@ -303,7 +303,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   U_SONIC_Av:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: u_rot
         instrument: Campbell Scientific CSAT3B
@@ -311,7 +311,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   U_SONIC_Vr:
     statistic_type: variance
-    height: 30.0
+    height: 29
     input_variables:
       - name: u_var
         instrument: Campbell Scientific CSAT3B
@@ -319,7 +319,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   V_SONIC_Av:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: v_rot
         instrument: Campbell Scientific CSAT3B
@@ -327,7 +327,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   V_SONIC_Vr:
     statistic_type: variance
-    height: 30.0
+    height: 29
     input_variables:
       - name: v_var
         instrument: Campbell Scientific CSAT3B
@@ -335,7 +335,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   W_SONIC_Av:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: w_rot
         instrument: Campbell Scientific CSAT3B
@@ -343,7 +343,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   W_SONIC_Vr:
     statistic_type: variance
-    height: 30.0
+    height: 29
     input_variables:
       - name: w_var
         instrument: Campbell Scientific CSAT3B
@@ -351,7 +351,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   Wd_SONIC_Av:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: wind_dir
         instrument: Campbell Scientific CSAT3B
@@ -375,7 +375,7 @@ variables:
         file: CUP_AUTO_climate
   Ws_SONIC_Av:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: wind_speed
         instrument: Campbell Scientific CSAT3B
@@ -399,7 +399,7 @@ variables:
         file: CUP_AUTO_climate
   ps:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: air_pressure
         instrument: LI-COR LI-7500RS
@@ -407,7 +407,7 @@ variables:
         file: CumberlandPlain_EP_MASTER
   ustar:
     statistic_type: average
-    height: 30.0
+    height: 29
     input_variables:
       - name: u*
         instrument: Campbell Scientific CSAT3B

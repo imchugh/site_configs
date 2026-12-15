@@ -22,7 +22,7 @@ variables:
         file: Fletcherview_EC_slow_core
   AH_IRGA_Av:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: Ah_7500_filtered
         instrument: LI-COR LI-7500RS
@@ -30,7 +30,7 @@ variables:
         file: Fletcherview_EC_slow_core
   AH_IRGA_Vr:
     statistic_type: variance
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covAhAh
         instrument: LI-COR LI-7500RS
@@ -38,7 +38,7 @@ variables:
         file: Fletcherview_EC_slow_core
   CO2c_IRGA_Av:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: Cc_7500_filtered
         instrument: LI-COR LI-7500RS
@@ -46,7 +46,7 @@ variables:
         file: Fletcherview_EC_slow_core
   CO2c_IRGA_Vr:
     statistic_type: variance
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covCcCc
         instrument: LI-COR LI-7500RS
@@ -54,7 +54,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Diag_IRGA:
     variable_type: counter
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: 7500_Warn
         instrument: LI-COR LI-7500RS
@@ -63,7 +63,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Diag_SONIC:
     variable_type: counter
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: CSAT_Warn
         instrument: Campbell Scientific CSAT3B
@@ -196,7 +196,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Sig_IRGA:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: sig_strn_7500_Avg
         instrument: LI-COR LI-7500RS
@@ -360,7 +360,7 @@ variables:
         file: Fletcherview_soil_slow_soil
   Tv_SONIC_Av:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: Tv_CSAT_filtered
         instrument: Campbell Scientific CSAT3B
@@ -368,7 +368,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Tv_SONIC_Vr:
     statistic_type: variance
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covTvTv
         instrument: Campbell Scientific CSAT3B
@@ -376,7 +376,7 @@ variables:
         file: Fletcherview_EC_slow_core
   UxA:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUxAh
         instrument:
@@ -386,7 +386,7 @@ variables:
         file: Fletcherview_EC_slow_core
   UxC:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUxCc
         instrument:
@@ -396,7 +396,7 @@ variables:
         file: Fletcherview_EC_slow_core
   UxT:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUxTv
         instrument: Campbell Scientific CSAT3B
@@ -404,7 +404,7 @@ variables:
         file: Fletcherview_EC_slow_core
   UxUy:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUxUy
         instrument: Campbell Scientific CSAT3B
@@ -412,7 +412,7 @@ variables:
         file: Fletcherview_EC_slow_core
   UxUz:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUzUx
         instrument: Campbell Scientific CSAT3B
@@ -420,7 +420,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Ux_SONIC_Av:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: Ux_filtered
         instrument: Campbell Scientific CSAT3B
@@ -428,7 +428,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Ux_SONIC_Vr:
     statistic_type: variance
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUxUx
         instrument: Campbell Scientific CSAT3B
@@ -436,7 +436,7 @@ variables:
         file: Fletcherview_EC_slow_core
   UyA:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUyAh
         instrument:
@@ -446,7 +446,7 @@ variables:
         file: Fletcherview_EC_slow_core
   UyC:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUyCc
         instrument:
@@ -456,7 +456,7 @@ variables:
         file: Fletcherview_EC_slow_core
   UyT:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUyTv
         instrument: Campbell Scientific CSAT3B
@@ -464,7 +464,7 @@ variables:
         file: Fletcherview_EC_slow_core
   UyUz:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUzUy
         instrument: Campbell Scientific CSAT3B
@@ -472,7 +472,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Uy_SONIC_Av:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: Uy_filtered
         instrument: Campbell Scientific CSAT3B
@@ -480,7 +480,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Uy_SONIC_Vr:
     statistic_type: variance
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUyUy
         instrument: Campbell Scientific CSAT3B
@@ -488,7 +488,7 @@ variables:
         file: Fletcherview_EC_slow_core
   UzA:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUzAh
         instrument:
@@ -498,7 +498,7 @@ variables:
         file: Fletcherview_EC_slow_core
   UzC:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUzCc
         instrument:
@@ -508,7 +508,7 @@ variables:
         file: Fletcherview_EC_slow_core
   UzT:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUzTv
         instrument: Campbell Scientific CSAT3B
@@ -516,7 +516,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Uz_SONIC_Av:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: Uz_filtered
         instrument: Campbell Scientific CSAT3B
@@ -524,7 +524,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Uz_SONIC_Vr:
     statistic_type: variance
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: covUzUz
         instrument: Campbell Scientific CSAT3B
@@ -540,7 +540,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Wd_SONIC_Av:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: WD_CSAT_Compass_Avg
         instrument: Campbell Scientific CSAT3B
@@ -548,7 +548,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Wd_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: WD_CSAT_Sd
         instrument: Campbell Scientific CSAT3B
@@ -556,7 +556,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Ws_SONIC_Av:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: WS_CSAT_Avg
         instrument: Campbell Scientific CSAT3B
@@ -564,7 +564,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Ws_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: WS_CSAT_Sd
         instrument: Campbell Scientific CSAT3B
@@ -572,7 +572,7 @@ variables:
         file: Fletcherview_EC_slow_core
   ps:
     statistic_type: average
-    height: 23.0
+    height: 26.36
     input_variables:
       - name: ps_7500_filtered
         instrument: LI-COR LI-7500RS
@@ -580,7 +580,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Fco2:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: Fc_raw_Avg
         instrument:
@@ -590,7 +590,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Fe:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: Fe_raw_Avg
         instrument:
@@ -600,7 +600,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Fh:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: Fh_Avg
         instrument: Campbell Scientific CSAT3B
@@ -608,7 +608,7 @@ variables:
         file: Fletcherview_EC_slow_core
   Fm:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: Fm_Avg
         instrument: Campbell Scientific CSAT3B
@@ -616,7 +616,7 @@ variables:
         file: Fletcherview_EC_slow_core
   ustar:
     statistic_type: average
-    height: 24.5
+    height: 26.36
     input_variables:
       - name: ustar_Avg
         instrument: Campbell Scientific CSAT3B

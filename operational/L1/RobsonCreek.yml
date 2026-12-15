@@ -7,7 +7,7 @@ flux_file: RobsonCreek_EC_T30min_all
 variables:
   Sig_IRGA:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: SigStr_Li7500_Avg
         instrument: LI-COR LI-7500RS
@@ -23,7 +23,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   AH_IRGA_Av:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: Ah_Li7500_Avg
         instrument: LI-COR LI-7500RS
@@ -31,7 +31,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   AH_IRGA_Vr:
     statistic_type: variance
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covAhAh
         instrument: LI-COR LI-7500RS
@@ -39,7 +39,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   CO2c_IRGA_Av:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: Cc_Li7500_Avg
         instrument: LI-COR LI-7500RS
@@ -47,7 +47,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   CO2c_IRGA_Vr:
     statistic_type: variance
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covCcCc
         instrument: LI-COR LI-7500RS
@@ -55,7 +55,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Diag_IRGA:
     variable_type: counter
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: Li7500_Warn
         instrument: LI-COR LI-7500RS
@@ -64,7 +64,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Diag_SONIC:
     variable_type: counter
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: CSAT_Warn
         instrument: Campbell Scientific CSAT3B
@@ -196,7 +196,7 @@ variables:
         file: RobsonCreek_soil_T30min_all
   Tv_SONIC_Av:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: Tv_CSAT_Avg
         instrument: Campbell Scientific CSAT3B
@@ -204,7 +204,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Tv_SONIC_Vr:
     statistic_type: variance
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covTvTv
         instrument: Campbell Scientific CSAT3B
@@ -212,7 +212,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   UxA:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUxAh
         instrument:
@@ -222,7 +222,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   UxC:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUxCc
         instrument:
@@ -232,7 +232,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   UxT:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUxTv
         instrument: Campbell Scientific CSAT3B
@@ -240,7 +240,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   UxUy:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUxUy
         instrument: Campbell Scientific CSAT3B
@@ -248,7 +248,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   UxUz:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUzUx
         instrument: Campbell Scientific CSAT3B
@@ -256,7 +256,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Ux_SONIC_Av:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: Ux_CSAT_Avg
         instrument: Campbell Scientific CSAT3B
@@ -264,7 +264,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Ux_SONIC_Vr:
     statistic_type: variance
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUxUx
         instrument: Campbell Scientific CSAT3B
@@ -272,7 +272,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   UyA:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUyAh
         instrument:
@@ -282,7 +282,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   UyC:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUyCc
         instrument:
@@ -292,7 +292,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   UyT:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUyTv
         instrument: Campbell Scientific CSAT3B
@@ -300,7 +300,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   UyUz:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUzUy
         instrument: Campbell Scientific CSAT3B
@@ -308,7 +308,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Uy_SONIC_Av:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: Uy_CSAT_Avg
         instrument: Campbell Scientific CSAT3B
@@ -316,7 +316,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Uy_SONIC_Vr:
     statistic_type: variance
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUyUy
         instrument: Campbell Scientific CSAT3B
@@ -324,7 +324,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   UzA:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUzAh
         instrument:
@@ -334,7 +334,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   UzC:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUzCc
         instrument:
@@ -344,7 +344,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   UzT:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUzTv
         instrument: Campbell Scientific CSAT3B
@@ -352,7 +352,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Uz_SONIC_Av:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: Uz_CSAT_Avg
         instrument: Campbell Scientific CSAT3B
@@ -360,7 +360,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Uz_SONIC_Vr:
     statistic_type: variance
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: covUzUz
         instrument: Campbell Scientific CSAT3B
@@ -376,7 +376,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Wd_SONIC_Av:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: WD_CSAT_Compass_Avg
         instrument: Campbell Scientific CSAT3B
@@ -384,7 +384,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Wd_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 40
+    height: 41.5
     input_variables:
       - name: WD_CSAT_Sd
         instrument: Campbell Scientific CSAT3B
@@ -392,7 +392,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Ws_SONIC_Av:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: WS_CSAT_Avg
         instrument: Campbell Scientific CSAT3B
@@ -400,7 +400,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   ps:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: ps_Li7500_Avg
         instrument: LI-COR LI-7500RS
@@ -408,7 +408,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Fco2:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: Fc_Avg
         instrument:
@@ -418,7 +418,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Fh:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: Fh_Avg
         instrument: Campbell Scientific CSAT3B
@@ -426,7 +426,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Fm:
     statistic_type: average
-    height: 40
+    height: 41.5
     input_variables:
       - name: Fm_Avg
         instrument: Campbell Scientific CSAT3B
@@ -434,7 +434,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Fe:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: Fe_Avg
         instrument:
@@ -444,7 +444,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   ustar:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: ustar_Avg
         instrument: Campbell Scientific CSAT3B
@@ -460,7 +460,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   Tint_SONIC:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: Tpcb_CSAT
         instrument: Campbell Scientific CSAT3B
@@ -468,7 +468,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   RHint_SONIC:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: RHpcb_CSAT
         instrument: Campbell Scientific CSAT3B
@@ -476,7 +476,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   pitch_SONIC:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: pitch_CSAT
         instrument: Campbell Scientific CSAT3B
@@ -484,7 +484,7 @@ variables:
         file: RobsonCreek_EC_T30min_all
   roll_SONIC:
     statistic_type: average
-    height: 40.0
+    height: 41.5
     input_variables:
       - name: roll_CSAT
         instrument: Campbell Scientific CSAT3B

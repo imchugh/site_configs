@@ -15,7 +15,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   AH_IRGA_Av:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: H2O_irga_mean
         instrument: LI-COR LI-7500RS
@@ -23,7 +23,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   AH_IRGA_Sd:
     statistic_type: standard_deviation
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: H2O_irga_stdev
         instrument: LI-COR LI-7500RS
@@ -31,7 +31,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   CO2c_IRGA_Av:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: CO2_irga_mean
         instrument: LI-COR LI-7500RS
@@ -39,7 +39,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   CO2c_IRGA_Sd:
     statistic_type: standard_deviation
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: CO2_irga_stdev
         instrument: LI-COR LI-7500RS
@@ -47,7 +47,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Diag_IRGA:
     variable_type: counter
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: irga_samples_Tot
         instrument: LI-COR LI-7500RS
@@ -56,7 +56,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Diag_SONIC:
     variable_type: counter
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: sonic_samples_Tot
         instrument: Campbell Scientific CSAT3B
@@ -65,7 +65,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Fco2:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Fco2
         instrument:
@@ -75,7 +75,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Fe:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Fe
         instrument:
@@ -85,7 +85,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Fh:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Fh
         instrument: Campbell Scientific CSAT3B
@@ -93,7 +93,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Fm:
     statistic_type: average
-    height: 41
+    height: 40.2
     input_variables:
       - name: tau
         instrument: Campbell Scientific CSAT3B
@@ -165,7 +165,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Sig_IRGA:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: sig_str_irga_Avg
         instrument: LI-COR LI-7500RS
@@ -347,7 +347,7 @@ variables:
         file: WombatStateForest_soil_Soil
   Tv_SONIC_Av:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Tsonic_Avg
         instrument: Campbell Scientific CSAT3B
@@ -355,7 +355,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Tv_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Tsonic_stdev
         instrument: Campbell Scientific CSAT3B
@@ -363,7 +363,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   ustar:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: u_star
         instrument: Campbell Scientific CSAT3B
@@ -371,7 +371,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   UxA:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: H2O_Ux_cov
         instrument:
@@ -381,7 +381,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   UxC:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: CO2_Ux_cov
         instrument:
@@ -391,7 +391,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   UxT:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Tsonic_Ux_cov
         instrument: Campbell Scientific CSAT3B
@@ -399,7 +399,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   UxUy:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Ux_Uy_cov
         instrument: Campbell Scientific CSAT3B
@@ -407,7 +407,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   UxUz:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Ux_Uz_cov
         instrument: Campbell Scientific CSAT3B
@@ -415,7 +415,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Ux_SONIC_Av:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Ux_Avg
         instrument: Campbell Scientific CSAT3B
@@ -423,7 +423,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Ux_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Ux_stdev
         instrument: Campbell Scientific CSAT3B
@@ -431,7 +431,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   UyA:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: H2O_Uy_cov
         instrument:
@@ -441,7 +441,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   UyC:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: CO2_Uy_cov
         instrument:
@@ -451,7 +451,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   UyT:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Tsonic_Uy_cov
         instrument: Campbell Scientific CSAT3B
@@ -459,7 +459,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   UyUz:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Uy_Uz_cov
         instrument: Campbell Scientific CSAT3B
@@ -467,7 +467,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Uy_SONIC_Av:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Uy_Avg
         instrument: Campbell Scientific CSAT3B
@@ -475,7 +475,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Uy_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Uy_stdev
         instrument: Campbell Scientific CSAT3B
@@ -483,7 +483,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   UzA:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: H2O_Uz_cov
         instrument:
@@ -493,7 +493,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   UzC:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: CO2_Uz_cov
         instrument:
@@ -503,7 +503,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   UzT:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Tsonic_Uz_cov
         instrument: Campbell Scientific CSAT3B
@@ -511,7 +511,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Uz_SONIC_Av:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Uz_Avg
         instrument: Campbell Scientific CSAT3B
@@ -519,7 +519,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Uz_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: Uz_stdev
         instrument: Campbell Scientific CSAT3B
@@ -535,7 +535,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Wd_SONIC_Av:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: wnd_dir_compass
         instrument: Campbell Scientific CSAT3B
@@ -543,7 +543,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Wd_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 41
+    height: 40.2
     input_variables:
       - name: std_wnd_dir
         instrument: Campbell Scientific CSAT3B
@@ -551,7 +551,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   Ws_SONIC_Av:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: wnd_spd
         instrument: Campbell Scientific CSAT3B
@@ -559,7 +559,7 @@ variables:
         file: WombatStateForest_EC_TERNflux
   ps:
     statistic_type: average
-    height: 41.0
+    height: 40.2
     input_variables:
       - name: amb_press_irga_mean
         instrument: LI-COR LI-7500RS

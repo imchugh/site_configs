@@ -7,7 +7,7 @@ flux_file: TiTreeEast_EC_TERNflux
 variables:
   Fh:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: Fh_Avg
       instrument: Campbell Scientific CSAT3
@@ -21,7 +21,7 @@ variables:
       begin: 2025-09-24 14:00
   Fm:
     statistic_type: average
-    height: 10
+    height: 9.8
     input_variables:
     - name: Fm_Avg
       instrument: Campbell Scientific CSAT3
@@ -35,7 +35,7 @@ variables:
       begin: 2025-09-24 14:00
   ustar:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: ustar_Avg
       instrument: Campbell Scientific CSAT3
@@ -49,7 +49,7 @@ variables:
       begin: 2025-09-24 14:00
   Tv_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covTvTv
       instrument: Campbell Scientific CSAT3
@@ -64,7 +64,7 @@ variables:
       begin: 2025-09-24 14:00
   UxT:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUxTv
       instrument: Campbell Scientific CSAT3
@@ -78,7 +78,7 @@ variables:
       begin: 2025-09-24 14:00
   UyT:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUyTv
       instrument: Campbell Scientific CSAT3
@@ -92,7 +92,7 @@ variables:
       begin: 2025-09-24 14:00
   UzT:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUzTv
       instrument: Campbell Scientific CSAT3
@@ -106,7 +106,7 @@ variables:
       begin: 2025-09-24 14:00
   Ux_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUxUx
       instrument: Campbell Scientific CSAT3
@@ -121,7 +121,7 @@ variables:
       begin: 2025-09-24 14:00
   UxUy:
     statistic_type: covariance
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUxUy
       instrument: Campbell Scientific CSAT3
@@ -135,7 +135,7 @@ variables:
       begin: 2025-09-24 14:00
   UxUz:
     statistic_type: covariance
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUzUx
       instrument: Campbell Scientific CSAT3
@@ -149,7 +149,7 @@ variables:
       begin: 2025-09-24 14:00
   Uy_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUyUy
       instrument: Campbell Scientific CSAT3
@@ -164,7 +164,7 @@ variables:
       begin: 2025-09-24 14:00
   UyUz:
     statistic_type: covariance
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUzUy
       instrument: Campbell Scientific CSAT3
@@ -178,7 +178,7 @@ variables:
       begin: 2025-09-24 14:00
   Uz_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUzUz
       instrument: Campbell Scientific CSAT3
@@ -193,7 +193,7 @@ variables:
       begin: 2025-09-24 14:00
   Ws_SONIC_Av:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: WS_CSAT_Avg
       instrument: Campbell Scientific CSAT3
@@ -207,7 +207,7 @@ variables:
       begin: 2025-09-24 14:00
   Wd_SONIC_Av:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: WD_CSAT_Compass_Avg
       instrument: Campbell Scientific CSAT3
@@ -221,7 +221,7 @@ variables:
       begin: 2025-09-24 14:00
   Wd_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: WD_CSAT_Sd
       instrument: Campbell Scientific CSAT3
@@ -235,7 +235,7 @@ variables:
       begin: 2025-09-24 14:00
   Ux_SONIC_Av:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: Ux_CSAT_Avg
       instrument: Campbell Scientific CSAT3
@@ -249,7 +249,7 @@ variables:
       begin: 2025-09-24 14:00
   Uy_SONIC_Av:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: Uy_CSAT_Avg
       instrument: Campbell Scientific CSAT3
@@ -263,7 +263,7 @@ variables:
       begin: 2025-09-24 14:00
   Uz_SONIC_Av:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: Uz_CSAT_Avg
       instrument: Campbell Scientific CSAT3
@@ -277,7 +277,7 @@ variables:
       begin: 2025-09-24 14:00
   Tv_SONIC_Av:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: Tv_CSAT_Avg
       instrument: Campbell Scientific CSAT3
@@ -291,7 +291,7 @@ variables:
       begin: 2025-09-24 14:00
   Diag_SONIC:
     variable_type: counter
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: CSAT_Warn
       instrument: Campbell Scientific CSAT3
@@ -307,7 +307,7 @@ variables:
       begin: 2025-09-24 14:00
   Fco2:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: Fco2
       instrument:
@@ -317,7 +317,7 @@ variables:
       file: TiTreeEast_EC_TERNflux
   Fe:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: Fe
       instrument:
@@ -327,7 +327,7 @@ variables:
       file: TiTreeEast_EC_TERNflux
   CO2c_IRGA_Sd:
     statistic_type: standard_deviation
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covCcCc
       instrument: LI-COR LI-7500A
@@ -342,7 +342,7 @@ variables:
       begin: 2025-09-24 14:00
   UxC:
     statistic_type: covariance
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUxCc
       instrument:
@@ -360,7 +360,7 @@ variables:
       begin: 2025-09-24 14:00
   UyC:
     statistic_type: covariance
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUyCc
       instrument:
@@ -378,7 +378,7 @@ variables:
       begin: 2025-09-24 14:00
   UzC:
     statistic_type: covariance
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUzCc
       instrument:
@@ -396,7 +396,7 @@ variables:
       begin: 2025-09-24 14:00
   AH_IRGA_Sd:
     statistic_type: standard_deviation
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covAhAh
       instrument: LI-COR LI-7500A
@@ -411,7 +411,7 @@ variables:
       begin: 2025-09-24 14:00
   UxA:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUxAh
       instrument:
@@ -429,7 +429,7 @@ variables:
       begin: 2025-09-24 14:00
   UyA:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUyAh
       instrument:
@@ -447,7 +447,7 @@ variables:
       begin: 2025-09-24 14:00
   UzA:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: covUzAh
       instrument:
@@ -465,7 +465,7 @@ variables:
       begin: 2025-09-24 14:00
   CO2c_IRGA_Av:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: Cc_7500_Avg
       instrument: LI-COR LI-7500A
@@ -479,7 +479,7 @@ variables:
       begin: 2025-09-24 14:00
   AH_IRGA_Av:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: Ah_7500_Avg
       instrument: LI-COR LI-7500A
@@ -493,7 +493,7 @@ variables:
       begin: 2025-09-24 14:00
   ps:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: ps_7500_Avg
       instrument: LI-COR LI-7500A
@@ -507,7 +507,7 @@ variables:
       begin: 2025-09-24 14:00
   Diag_IRGA:
     variable_type: counter
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: 7500_Warn
       instrument: LI-COR LI-7500A
@@ -523,7 +523,7 @@ variables:
       begin: 2025-09-24 14:00
   Sig_IRGA:
     statistic_type: average
-    height: 10.0
+    height: 9.8
     input_variables:
     - name: AGC_7500_Avg
       instrument: LI-COR LI-7500A

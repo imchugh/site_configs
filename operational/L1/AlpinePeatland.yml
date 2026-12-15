@@ -6,7 +6,7 @@ flux_file: AlpinePeatland_EC_flux
 variables:
   Fh:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Hs
         instrument: Campbell Scientific CSAT3A
@@ -14,7 +14,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Tv_SONIC_Av:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Ts_Avg
         instrument: Campbell Scientific CSAT3A
@@ -22,7 +22,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Fm:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: tau
         instrument: Campbell Scientific CSAT3A
@@ -30,7 +30,7 @@ variables:
         file: AlpinePeatland_EC_flux
   ustar:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: u_star
         instrument: Campbell Scientific CSAT3A
@@ -38,7 +38,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Tv_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Ts_stdev
         instrument: Campbell Scientific CSAT3A
@@ -46,7 +46,7 @@ variables:
         file: AlpinePeatland_EC_flux
   UxT:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Ts_Ux_cov
         instrument: Campbell Scientific CSAT3A
@@ -54,7 +54,7 @@ variables:
         file: AlpinePeatland_EC_flux
   UyT:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Ts_Uy_cov
         instrument: Campbell Scientific CSAT3A
@@ -62,7 +62,7 @@ variables:
         file: AlpinePeatland_EC_flux
   UzT:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Ts_Uz_cov
         instrument: Campbell Scientific CSAT3A
@@ -70,7 +70,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Ux_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Ux_stdev
         instrument: Campbell Scientific CSAT3A
@@ -78,7 +78,7 @@ variables:
         file: AlpinePeatland_EC_flux
   UxUy:
     statistic_type: covariance
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Ux_Uy_cov
         instrument: Campbell Scientific CSAT3A
@@ -86,7 +86,7 @@ variables:
         file: AlpinePeatland_EC_flux
   UxUz:
     statistic_type: covariance
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Ux_Uz_cov
         instrument: Campbell Scientific CSAT3A
@@ -94,7 +94,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Uy_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Uy_stdev
         instrument: Campbell Scientific CSAT3A
@@ -102,7 +102,7 @@ variables:
         file: AlpinePeatland_EC_flux
   UyUz:
     statistic_type: covariance
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Uy_Uz_cov
         instrument: Campbell Scientific CSAT3A
@@ -110,7 +110,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Uz_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Uz_stdev
         instrument: Campbell Scientific CSAT3A
@@ -118,7 +118,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Ws_SONIC_Av:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: WS_CSAT
         instrument: Campbell Scientific CSAT3A
@@ -126,7 +126,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Wd_SONIC_Av:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: WD_CSAT_compass
         instrument: Campbell Scientific CSAT3A
@@ -134,7 +134,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Wd_SONIC_Sd:
     statistic_type: standard_deviation
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: WD_CSAT_std
         instrument: Campbell Scientific CSAT3A
@@ -142,7 +142,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Ux_SONIC_Av:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Ux_Avg
         instrument: Campbell Scientific CSAT3A
@@ -150,7 +150,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Uy_SONIC_Av:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Uy_Avg
         instrument: Campbell Scientific CSAT3A
@@ -158,7 +158,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Uz_SONIC_Av:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Uz_Avg
         instrument: Campbell Scientific CSAT3A
@@ -166,7 +166,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Diag_SONIC:
     variable_type: counter
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: f_CSAT_samples_Tot
         instrument: Campbell Scientific CSAT3A
@@ -175,7 +175,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Fco2:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: Fco2_wpl
         instrument:
@@ -185,7 +185,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Fe:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: LE_wpl
         instrument:
@@ -195,7 +195,7 @@ variables:
         file: AlpinePeatland_EC_flux
   CO2c_IRGA_Sd:
     statistic_type: standard_deviation
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: CO2_stdev
         instrument: Campbell Scientific EC150
@@ -203,7 +203,7 @@ variables:
         file: AlpinePeatland_EC_flux
   UxC:
     statistic_type: covariance
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: CO2_Ux_cov
         instrument:
@@ -213,7 +213,7 @@ variables:
         file: AlpinePeatland_EC_flux
   UyC:
     statistic_type: covariance
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: CO2_Uy_cov
         instrument:
@@ -223,7 +223,7 @@ variables:
         file: AlpinePeatland_EC_flux
   UzC:
     statistic_type: covariance
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: CO2_Uz_cov
         instrument:
@@ -233,7 +233,7 @@ variables:
         file: AlpinePeatland_EC_flux
   AH_IRGA_Sd:
     statistic_type: standard_deviation
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: H2O_stdev
         instrument: Campbell Scientific EC150
@@ -241,7 +241,7 @@ variables:
         file: AlpinePeatland_EC_flux
   UxA:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: H2O_Ux_cov
         instrument:
@@ -251,7 +251,7 @@ variables:
         file: AlpinePeatland_EC_flux
   UyA:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: H2O_Uy_cov
         instrument:
@@ -261,7 +261,7 @@ variables:
         file: AlpinePeatland_EC_flux
   UzA:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: H2O_Uz_cov
         instrument:
@@ -271,7 +271,7 @@ variables:
         file: AlpinePeatland_EC_flux
   CO2c_IRGA_Av:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: CO2_mean
         instrument: Campbell Scientific EC150
@@ -279,7 +279,7 @@ variables:
         file: AlpinePeatland_EC_flux
   AH_IRGA_Av:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: H2O_mean
         instrument: Campbell Scientific EC150
@@ -287,7 +287,7 @@ variables:
         file: AlpinePeatland_EC_flux
   ps:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: PTB110_P_Avg
         instrument: Campbell Scientific EC150
@@ -295,7 +295,7 @@ variables:
         file: AlpinePeatland_EC_flux
   Diag_IRGA:
     variable_type: counter
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: f_EC150_samples_Tot
         instrument: Campbell Scientific EC150
@@ -304,7 +304,7 @@ variables:
         file: AlpinePeatland_EC_flux
   SigCO2_IRGA:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: CO2_sig_strgth_Avg
         instrument: Campbell Scientific EC150
@@ -312,7 +312,7 @@ variables:
         file: AlpinePeatland_EC_flux
   SigH2O_IRGA:
     statistic_type: average
-    height: 2.5
+    height: 2.4
     input_variables:
       - name: H2O_sig_strgth_Avg
         instrument: Campbell Scientific EC150

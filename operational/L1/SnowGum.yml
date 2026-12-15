@@ -75,7 +75,7 @@ variables:
         file: SnowGum_EC_Flux_Notes
   Fco2:
     statistic_type: average
-    height: 10.0
+    height: 14
     input_variables:
       - name: FC_mass
         instrument:
@@ -85,7 +85,7 @@ variables:
         file: SnowGum_EC_Flux_CSFormat
   Fco2_Ct:
     variable_type: counter
-    height: 10.0
+    height: 14
     input_variables:
       - name: FC_samples
         instrument:
@@ -96,7 +96,7 @@ variables:
         file: SnowGum_EC_Flux_CSFormat
   Fco2_QC:
     variable_type: quality_flag
-    height: 10.0
+    height: 14
     input_variables:
       - name: FC_QC
         instrument:
@@ -106,7 +106,7 @@ variables:
         file: SnowGum_EC_Flux_CSFormat
   Fe:
     statistic_type: average
-    height: 10.0
+    height: 14
     input_variables:
       - name: LE
         instrument:
@@ -116,7 +116,7 @@ variables:
         file: SnowGum_EC_Flux_CSFormat
   Fe_Ct:
     variable_type: counter
-    height: 10.0
+    height: 14
     input_variables:
       - name: LE_samples
         instrument:
@@ -127,7 +127,7 @@ variables:
         file: SnowGum_EC_Flux_CSFormat
   Fe_QC:
     variable_type: quality_flag
-    height: 10.0
+    height: 14
     input_variables:
       - name: LE_QC
         instrument:
@@ -338,7 +338,7 @@ variables:
         file: SnowGum_EC_Flux_CSFormat
   UxA:
     statistic_type: average
-    height: 10.0
+    height: 14
     input_variables:
       - name: UxH2O_Cov
         instrument:
@@ -348,7 +348,7 @@ variables:
         file: SnowGum_EC_Flux_Notes
   UxC:
     statistic_type: average
-    height: 10.0
+    height: 14
     input_variables:
       - name: UxCO2_Cov
         instrument:
@@ -398,7 +398,7 @@ variables:
         file: SnowGum_EC_Flux_Notes
   UyA:
     statistic_type: average
-    height: 10.0
+    height: 14
     input_variables:
       - name: UyH2O_Cov
         instrument:
@@ -408,7 +408,7 @@ variables:
         file: SnowGum_EC_Flux_Notes
   UyC:
     statistic_type: average
-    height: 10.0
+    height: 14
     input_variables:
       - name: UyCO2_Cov
         instrument:
@@ -450,7 +450,7 @@ variables:
         file: SnowGum_EC_Flux_Notes
   UzA:
     statistic_type: average
-    height: 10.0
+    height: 14
     input_variables:
       - name: UzH2O_Cov
         instrument:
@@ -460,7 +460,7 @@ variables:
         file: SnowGum_EC_Flux_Notes
   UzC:
     statistic_type: average
-    height: 10.0
+    height: 14
     input_variables:
       - name: UzCO2_Cov
         instrument:
@@ -470,7 +470,7 @@ variables:
         file: SnowGum_EC_Flux_Notes
   UzT:
     statistic_type: average
-    height: 10.0
+    height: 14
     input_variables:
       - name: TsUz_Cov
         instrument:
