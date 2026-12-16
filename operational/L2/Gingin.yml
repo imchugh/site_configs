@@ -80,3 +80,32 @@ variables:
           10:00-12:30, valid from 13:00. Fld/Flu are corrected with Tb (median
           1e9 W/m^2 meanwhile), so all three are unsalvageable (user,
           2026-11-16).
+  # RH depends on its own probe's Ta (TERN QC policy, ep_system
+  # docs/processing_rules_TERN.md): a failing Vaisala HMP155 reads Ta at a fault
+  # value, which the range check rejects, while its RH stays in range.
+  # 2026-12-17 network scan, site_issues.md.
+# Not RH_7m: its Ta faults are hot (about 57 degC) while its RH agrees with
+  # the other probes at ~100% in fog, so its RH may be good (176 records).
+  RH_2m:
+    dependency_check: [Ta_2m]
+    comment: >-
+      Same HMP155 as Ta_2m. 8,761 records 2022-08 to 2026-12 (most 2024-25)
+      with Ta at about -80 degC and RH about 0.2% while the other probes read
+      near 100% (fog). Still happening in December 2026.
+  RH_4m:
+    dependency_check: [Ta_4m]
+    comment: >-
+      Same HMP155 as Ta_4m. 5,055 records 2022-06 to 2026-12 (most 2025-26)
+      with Ta at about -80 degC and RH about 0.2% while the other probes read
+      near 100% (fog). Still happening in December 2026.
+  RH_10m:
+    dependency_check: [Ta_10m]
+    comment: >-
+      Same HMP155 as Ta_10m. 12,407 records 2023-11 to 2026-12 with Ta at
+      about -80 degC and RH about 0.2% while the other probes read near 100%
+      (fog). Still happening in December 2026.
+  RH_15m:
+    dependency_check: [Ta_15m]
+    comment: >-
+      Same HMP155 as Ta_15m. 80 records (mostly 2023-07) with Ta at about -80
+      degC and RH about 0.0%.

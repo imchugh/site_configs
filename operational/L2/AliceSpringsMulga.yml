@@ -5,3 +5,18 @@
 
 site: AliceSpringsMulga
 variables:
+  # RH depends on its own probe's Ta (TERN QC policy, ep_system
+  # docs/processing_rules_TERN.md): a failing Vaisala HMP155 reads Ta at a fault
+  # value, which the range check rejects, while its RH stays in range.
+  # 2026-12-17 network scan, site_issues.md.
+  RH_2m:
+    dependency_check: [Ta_2m]
+    comment: >-
+      Same HMP155 as Ta_2m. 29 records 2025-04-10/11 with Ta at about -85 degC
+      and RH flat at about 2.5% for hours.
+  RH_11.6m:
+    dependency_check: [Ta_11.6m]
+    comment: >-
+      Same HMP155 as Ta_11.6m. 1,411 records 2025-04-11 to 2025-05-20 with Ta
+      at about -79 degC and RH about 0.5% while RH_2m and the IRGA read about
+      40%.

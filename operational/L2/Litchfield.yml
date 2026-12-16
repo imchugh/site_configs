@@ -5,3 +5,18 @@
 
 site: Litchfield
 variables:
+  # RH depends on its own probe's Ta (TERN QC policy, ep_system
+  # docs/processing_rules_TERN.md): a failing Vaisala HMP155 reads Ta at a fault
+  # value, which the range check rejects, while its RH stays in range.
+  # 2026-12-17 network scan, site_issues.md.
+  RH_15m:
+    dependency_check: [Ta_15m]
+    comment: >-
+      Same HMP155 as Ta_15m. 5,497 records 2024-04-03 to 2024-09-18 with Ta at
+      -32 to -61 degC and RH about 10-15% while RH_30m and the IRGA read
+      50-64%.
+  RH_30m:
+    dependency_check: [Ta_30m]
+    comment: >-
+      Same HMP155 as Ta_30m. 417 records 2024-03-05 to 2024-04-10 with Ta
+      mostly about -78 degC and RH a median 32% off the other probe.

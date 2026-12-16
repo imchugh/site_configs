@@ -35,3 +35,12 @@ variables:
     flag_check: {source: [Fh_QC], reject: [8, 9]}
   Fm:
     flag_check: {source: [Fm_QC], reject: [8, 9]}
+  # RH depends on its own probe's Ta (TERN QC policy, ep_system
+  # docs/processing_rules_TERN.md): a failing Vaisala HMP155 reads Ta at a fault
+  # value, which the range check rejects, while its RH stays in range.
+  # 2026-12-17 network scan, site_issues.md.
+  RH_2m:
+    dependency_check: [Ta_2m]
+    comment: >-
+      Same HMP155 as Ta_2m. 309 records 2026-05 to 2026-10 with Ta at about
+      -79 degC and RH 0.0%.

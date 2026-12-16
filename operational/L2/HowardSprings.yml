@@ -38,6 +38,15 @@ variables:
           88% of records to the end of the old logger. The old program
           corrects Fld/Flu with Tb (Fld = raw + sigma*Tb^4, checked), so they
           are wrong too.
+  # RH depends on its own probe's Ta (TERN QC policy, ep_system
+  # docs/processing_rules_TERN.md): a failing Vaisala HMP155 reads Ta at a fault
+  # value, which the range check rejects, while its RH stays in range.
+  # 2026-12-17 network scan, site_issues.md.
+  RH_2m:
+    dependency_check: [Ta_2m]
+    comment: >-
+      Same HMP155 as Ta_2m. 759 records 2023-01 to 2023-02 with Ta at about
+      -38 degC and RH about 6% (the IRGA read about 80% more).
   Ta_23m:
     exclude_dates:
       - start: 2024-02-12 00:00

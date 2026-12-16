@@ -40,3 +40,12 @@ variables:
     range_check: {lower: 1, upper: 60}
   Ts_0.1mf:
     range_check: {lower: 1, upper: 60}
+  # RH depends on its own probe's Ta (TERN QC policy, ep_system
+  # docs/processing_rules_TERN.md): a failing Vaisala HMP155 reads Ta at a fault
+  # value, which the range check rejects, while its RH stays in range.
+  # 2026-12-17 network scan, site_issues.md.
+  RH_2.5m:
+    dependency_check: [Ta_2.5m]
+    comment: >-
+      Same HMP155 as Ta_2.5m. 1,289 records (most 2022-12 to 2023-01) with Ta
+      at -40 degC and RH 0.0%.
