@@ -1,8 +1,9 @@
 # L2 QC config for Calperum -- deltas from configs/L2/_range_defaults.yml only.
 #
-# Currently no deltas: every range in PyFluxPro's control file for this site
-# (templates/L2_autogen.txt, all plain RangeChecks) either matches the shared
-# defaults or was promoted into them, so all range checks use the defaults.
+# Every range in PyFluxPro's control file for this site (templates/
+# L2_autogen.txt, all plain RangeChecks) either matches the shared defaults or
+# was promoted into them. The only deltas are the Ta/RH/AH zero-record checks
+# below (2026-12-16).
 # A variable with no entry here is still range-checked from _range_defaults.yml.
 #
 # Ported with these translations (PyFluxPro's daily/near-real-time names vs
@@ -17,3 +18,15 @@
 
 site: Calperum
 variables:
+  # Exact-0.0 Ta/RH records (12, 2020-12-07 to 2024-08-20, in the same
+  # records for both), logged next to gaps and restarts: scan 2026-12-16,
+  # site_issues.md. RH below 1% is never real here (lowest genuine 3.9%), so
+  # RH's range rejects them and Ta and the calculated AH follow through
+  # their dependencies. Ta and RH share one probe, so Ta failing whenever RH
+  # does is right; don't copy the Ta dependency to a site where they don't.
+  RH_2m:
+    range_check: {lower: 1, upper: 110}
+  Ta_2m:
+    dependency_check: [RH_2m]
+  AH_2m:
+    dependency_check: [Ta_2m, RH_2m]

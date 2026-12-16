@@ -5,3 +5,10 @@
 
 site: Whroo
 variables:
+  # Exact-0.0 RH records (2026-06-01 16:30-17:00, after a gap): scan
+  # 2026-12-16, site_issues.md. RH below 1% is never real here (lowest genuine
+  # 7.9%). The calculated AH follows through its dependency.
+  RH_37m:
+    range_check: {lower: 1, upper: 110}
+  AH_37m:
+    dependency_check: [Ta_37m, RH_37m]
