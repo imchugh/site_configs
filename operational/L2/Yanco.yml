@@ -18,3 +18,25 @@ variables:
     range_check: {lower: -200, upper: 200}
   Fg_0.08me:  # default (-100, 150)
     range_check: {lower: -200, upper: 200}
+  # 4 m Vaisala HMP155 (Ta_4m, RH_4m). Failed from the profile's first record
+  # until 2025-10-08 09:30: Ta at the probe's -40 degC floor, RH mostly an
+  # exact 0.0 and otherwise 30-60% off the 2 m and 8 m probes (scan
+  # 2026-12-17, site_issues.md). Recovering over 2025-10-07/08 (Ta 9, -10,
+  # -8 degC against ~18), so the window runs to the last wrong record.
+  # The temperature channel failed again 2025-12-10 06:30-07:00 and
+  # 2026-05-30 11:30 to 2026-06-07 13:30, both at -40 degC, with RH 55-94%
+  # off: the HMP155 computes RH from its own temperature, so RH depends on
+  # Ta, which the range check rejects. AH_4m follows both through its
+  # default dependency.
+  Ta_4m:
+    exclude_dates:
+      - start: 2023-12-01 11:00
+        end: 2025-10-08 09:30
+        comment: &yanco_hmp155_4m >-
+          4 m HMP155 failed from the profile's first record: Ta at -40 degC,
+          RH mostly 0.0 and otherwise 30-60% off the 2 m and 8 m probes.
+          Window runs to the last wrong record of the 2025-10-07/08 recovery.
+  RH_4m:
+    dependency_check: [Ta_4m]
+    exclude_dates:
+      - {start: 2023-12-01 11:00, end: 2025-10-08 09:30, comment: *yanco_hmp155_4m}
