@@ -7,8 +7,6 @@ site: GreatWesternWoodlands
 variables:
   # Exact-0.0 RH record (2022-10-19 16:00, isolated): scan 2026-12-16,
   # site_issues.md. RH below 1% is never real here (lowest genuine 5.3%).
-  # The calculated AH follows through its dependency.
+  # The calculated AH follows through the network default (AH_<location>).
   RH_2m:
     range_check: {lower: 1, upper: 110}
-  AH_2m:
-    dependency_check: [Ta_2m, RH_2m]

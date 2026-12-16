@@ -7,8 +7,9 @@ variables:
   # Exact-0.0 Ta/RH records (2026-03-18 and 03-24 08:30, the first record
   # after a gap, in the same records for both; also RH ~0.00 and 0.04%):
   # scan 2026-12-16, site_issues.md. RH below 1% is never real here (lowest
-  # genuine 33%), so RH's range rejects them and Ta and the calculated AH
-  # follow through their dependencies. Ta and RH share one probe.
+  # genuine 33%), so RH's range rejects them and Ta follows through its
+  # dependency, AH through the network default (AH_<location>). Ta and RH
+  # share one probe.
   Ta_23m:
     dependency_check: [RH_23m]
     exclude_dates:
@@ -26,7 +27,6 @@ variables:
     exclude_dates:
       - {start: 2025-08-23 00:00, end: 2026-01-20 13:30, comment: *cb_hc2s3}
   AH_23m:
-    dependency_check: [Ta_23m, RH_23m]
     exclude_dates:
       - {start: 2025-08-23 00:00, end: 2026-01-20 13:30, comment: *cb_hc2s3}
   Fld:
