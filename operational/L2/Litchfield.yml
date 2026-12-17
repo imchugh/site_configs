@@ -20,3 +20,23 @@ variables:
     comment: >-
       Same HMP155 as Ta_30m. 417 records 2024-03-05 to 2024-04-10 with Ta
       mostly about -78 degC and RH a median 32% off the other probe.
+  # Both HMP155s failed in 2024 (2026-12-17 scan, site_issues.md); RH and AH
+  # follow through their dependencies. Their in-range readings during the
+  # failures are wrong too (e.g. 2-9 degC in April), so the whole failure is
+  # excluded. At 2024-03-20 11:00 the two swap behaviour (30 m recovers to
+  # 41 degC, 15 m drops to -89 degC): probably a site visit moving the probe.
+  Ta_30m:
+    exclude_dates:
+      - start: 2024-02-02 21:30
+        end: 2024-04-10 16:30
+        comment: >-
+          HMP155 failed at 2024-02-02 21:30 (Ta -44 then -79 degC, RH below 0),
+          erratic after the 2024-03-20 swap (Ta -27 to 41 degC, 2-9 degC daily
+          medians in April), recovered 2024-04-10 17:00.
+  Ta_15m:
+    exclude_dates:
+      - start: 2024-03-20 11:00
+        end: 2024-09-18 13:00
+        comment: >-
+          HMP155 failed at 2024-03-20 11:00 (Ta about -56 to -89 degC, in-range
+          but wrong in late August as it drifted), recovered 2024-09-18 13:30.

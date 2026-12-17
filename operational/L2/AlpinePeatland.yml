@@ -10,3 +10,16 @@ site: AlpinePeatland
 variables:
   Fld:  # default (200, 700)
     range_check: {lower: 150, upper: 700}
+  # Ta and RH frozen at -2.26 degC and 83.56% (every record identical) from
+  # 2026-06-05 22:30 to 2026-06-11 14:00; after one missing record, normal
+  # readings resume. 2026-12-17 scan, site_issues.md.
+  Ta_2.5m:
+    exclude_dates:
+      - start: 2026-06-05 22:30
+        end: 2026-06-11 14:00
+        comment: &ap_stuck >-
+          HMP155 output frozen: Ta -2.26 degC and RH 83.56% repeated for 273
+          records while the sonic and IRGA varied (sonic 1-5 degC).
+  RH_2.5m:
+    exclude_dates:
+      - {start: 2026-06-05 22:30, end: 2026-06-11 14:00, comment: *ap_stuck}

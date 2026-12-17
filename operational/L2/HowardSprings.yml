@@ -38,6 +38,17 @@ variables:
           88% of records to the end of the old logger. The old program
           corrects Fld/Flu with Tb (Fld = raw + sigma*Tb^4, checked), so they
           are wrong too.
+  # Ta_2m (HMP155) erratic from 2023-01-09 09:30 to 2023-03-04 17:30: of
+  # 1,635 records only 283 within 2 degC of Ta_23m, the rest -38 degC or up to
+  # 68 degC; RH_2m follows through its dependency. 2026-12-17 scan.
+  Ta_2m:
+    exclude_dates:
+      - start: 2023-01-09 09:30
+        end: 2023-03-04 17:30
+        comment: >-
+          2 m HMP155 failing: Ta reads -38 degC (the RH dependency's evidence)
+          or climbs to 40-68 degC, with few readings near Ta_23m in between.
+          Ends at the last wrong record before the probe settled.
   # RH depends on its own probe's Ta (TERN QC policy, ep_system
   # docs/processing_rules_TERN.md): a failing Vaisala HMP155 reads Ta at a fault
   # value, which the range check rejects, while its RH stays in range.

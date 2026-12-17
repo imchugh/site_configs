@@ -109,3 +109,16 @@ variables:
     comment: >-
       Same HMP155 as Ta_15m. 80 records (mostly 2023-07) with Ta at about -80
       degC and RH about 0.0%.
+  # Ta_10m (HMP155) erratic: readings up to 11 degC warmer than Ta_7m and
+  # Ta_15m, interleaved with normal ones, on most days of each window (and
+  # RH_10m ~8% off with it; RH_10m follows through its dependency). Nothing
+  # comparable outside the windows. 2026-12-17 scan, site_issues.md.
+  Ta_10m:
+    exclude_dates:
+      - start: 2025-01-13 08:30
+        end: 2025-05-31 14:00
+        comment: &gg_ta10 >-
+          Ta_10m erratic: up to 11 degC above the 7 m and 15 m probes, mostly at
+          night, interleaved with normal readings. Window runs from the first to
+          the last wrong record.
+      - {start: 2026-01-20 22:30, end: 2026-02-25 08:00, comment: *gg_ta10}
