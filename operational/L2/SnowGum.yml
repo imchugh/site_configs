@@ -4,7 +4,7 @@
 # RENAMED: CO2Sig_IRGA->SigCO2_IRGA, CO2_IRGA_Av->CO2c_IRGA_Av, CO2_IRGA_Sd->CO2c_IRGA_Sd, H2OSig_IRGA->SigH2O_IRGA
 
 # High elevation (1616m) -- clear-sky radiative cooling genuinely dips below the
-# default (200, 700), same regime as WombatStateForest (2026-09-29 audit).
+# default (200, 700), same regime as WombatForest (2026-09-29 audit).
 
 site: SnowGum
 variables:
